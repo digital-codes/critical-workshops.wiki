@@ -5,7 +5,7 @@ Das Sensor-Setup erfordert 4 Komponenten plus Kabel.
 Vermutlich werden wir eine kleine Plattform für die Montage der Sensoren bereitstellen.
 Falls das nicht geht, wird unser Aufbau etwas unordentlicher sein, wie unten zu sehen. Es sollte jedoch gleich funktionieren.
 
-![](setup1.jpg)
+![](/images/tvoc/setup1.jpg)
 
 ### Mikrocontroller
 ESP32-basiertes Entwicklungskit [Atom Matrix] (https://m5stack.com/products/atom-matrix-esp32-development-kit)
