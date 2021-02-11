@@ -1,4 +1,4 @@
-Welcome to the critical-workshops wiki!
+## Welcome to the critical-workshops wiki!
 
 **Zur deutschen Version geht es [hier](Willkommen) lang**
  
