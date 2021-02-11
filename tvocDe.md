@@ -5,7 +5,7 @@ Das Sensor-Setup erfordert 4 Komponenten plus Kabel.
 Vermutlich werden wir eine kleine Plattform für die Montage der Sensoren bereitstellen.
 Falls das nicht geht, wird unser Aufbau etwas unordentlicher sein, wie unten zu sehen. Es sollte jedoch gleich funktionieren.
 
-[[/images/tvoc/images/tvoc/setup1.jpg]]
+[[/images/tvoc/setup1.jpg]]
 
 ### Mikrocontroller
 ESP32-basiertes Entwicklungskit [Atom Matrix] (https://m5stack.com/products/atom-matrix-esp32-development-kit)
@@ -29,7 +29,7 @@ Wir müssen ein Programm schreiben, um dem Mikrocontroller (dem *atom*, erinners
 
 Um dies zu erreichen, benötigen wir einige Werkzeuge, wie unten gezeigt:
 
-[[/images/tvoc/swarch.jpg]
+[[/images/tvoc/swarch.jpg]]
 
 Von links nach rechts gegen den Uhrzeigersinn:
  * Der Atom und die Sensoren
