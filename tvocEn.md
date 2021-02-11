@@ -1,4 +1,4 @@
-*Die deutsche Version ist [hier](/tvocDe)*
+*Die deutsche Version ist [hier](tvocDe)*
 
 ## Setup
 The sensor setup requires 4 components plus cables. 
