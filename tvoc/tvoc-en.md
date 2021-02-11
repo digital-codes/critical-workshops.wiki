@@ -5,7 +5,7 @@ The sensor setup requires 4 components plus cables.
 We aim to provide a small platform to mount the sensors onto. 
 If this fails, our arrangement will be a bit messy like the one below. However, it should work alike.
 
-![](setup1.jpg)
+![](./setup1.jpg)
 
 ### Microcontroller 
 ESP32 based development kit [Atom Matrix](https://m5stack.com/products/atom-matrix-esp32-development-kit)
