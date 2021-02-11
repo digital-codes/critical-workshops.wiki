@@ -5,15 +5,7 @@ The sensor setup requires 4 components plus cables.
 We aim to provide a small platform to mount the sensors onto. 
 If this fails, our arrangement will be a bit messy like the one below. However, it should work alike.
 
-![](./setup1.jpg)
-
-[/images/tvoc/setup1.jpg]
-
-123
-
 [[/images/tvoc/setup1.jpg]]
-
-456
 
 ### Microcontroller 
 ESP32 based development kit [Atom Matrix](https://m5stack.com/products/atom-matrix-esp32-development-kit)
@@ -38,7 +30,7 @@ the sensor values and how to show the results to us.
 
 In order to accomplish this, we need a couple of tools as shown below:
 
-![](swarch.jpg)
+[[/images/tvoc/swarch.jpg]]
 
 From left to right, counterclockwise:
  * The atom and the sensors
@@ -55,7 +47,7 @@ In case you're already familiar with Arduino or similar stuff: yes, there is a f
 ### Software Downloads
 The [download page](https://m5stack.com/pages/download) of M5Stack provides a couple of programs for all major platforms (Windows, MacOS and Linux):
 
-![](m5downs.png)
+[[/images/tvoc/m5downs.png]]
 
 We need M5Burner, please download and install the version for your operating system. You might also need the CP2104 driver (probably you don't if on Linux). This is all you need if you follow the *easy track*.
 
