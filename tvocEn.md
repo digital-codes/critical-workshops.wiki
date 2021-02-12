@@ -81,10 +81,17 @@ The behaviour is shown in this little video
 
 [[/images/tvoc/example1.m4v]]
 
+![](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
+
+[Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
+
+
+
 The corresonding program is show here:
 
 [[/images/tvoc/example1.png]]
 
+https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/swarch.jpg
 
 
 
