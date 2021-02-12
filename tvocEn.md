@@ -10,19 +10,31 @@ If this fails, our arrangement will be a bit messy like the one below. However, 
 ### Microcontroller 
 ESP32 based development kit [Atom Matrix](https://m5stack.com/products/atom-matrix-esp32-development-kit)
 
+[[/images/tvoc/atom.jpg]]
+
+
 ### TVOC Sensor
 TVOC/eCO2 Gas Sensor Unit [SGP30](https://m5stack.com/products/tvoc-eco2-gas-unit-sgp30)
+
+[[/images/tvoc/tvocSensor.jpg]]
 
 ### Temperature Sensor
 Temperature and barometric pressure [BMP280](https://m5stack.com/collections/m5-unit/products/barometric-pressure-unitbmp280)
 
+[[/images/tvoc/baroSensor.jpg]]
+
 ### I2C Hub
 To connect all of the above we need the [hub](https://wiki.seeedstudio.com/Grove-I2C_Hub/) 
+
+[[/images/tvoc/hub.jpg]]
 
 ### Cables
 We need 3 cables to connect sensors and controller to the hub. The have different length but essentially the same function. 
 
-We also need a USB canble to hook up the Atom to your computer
+We also need a USB cable to hook up the Atom to your computer
+
+[[/images/tvoc/usbCable.jpg]]
+
 
 ## Software
 We need to write a program to tell the microcontroller (the *atom*, remember?) how to read
