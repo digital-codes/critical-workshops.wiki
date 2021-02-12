@@ -62,7 +62,7 @@ Arduino-IDE is a completely different kind of tool. While the atom is not an Ard
 ### Quick Intro
 ... not yet written ...
 
-### Example
+### Example Program
 This very simple example program can be used to very your setup and also to give you 
 a first impression of programming, using a visual tool.
 
@@ -70,17 +70,17 @@ The *atom* processor (or microcontroller) we are using has a small number of per
 Peripherals are features which enable some kind of information exchange between the
 user and the device. The standard terminology is *input and output interfaces*. In this case
 we have 25 color LEDs arranged in a 5 by 5 matrix on the top side of the processor. 
-At the same time the LED matrix as a whole can be used as a press-button, thus indicating our
-action to the machine.
+At the same time the LED matrix as a whole can be used as a press-button, thus indicating an action 
+from the user to the machine.
 
-A very simple program for example could display a green diagonal bar on the display, which is 
+The example will display a green diagonal bar on the LED matrix, which is 
 replaced by an orange diagonal bar in the opposite direction after one second. Then, after another
 second, we go back to the initial green bar and so on.
 
 The behaviour is shown in this little 
 [video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
 
-The corresonding program is shown here:
+The corresponding program is shown here:
 
 [[/images/tvoc/example1.png]]
 
