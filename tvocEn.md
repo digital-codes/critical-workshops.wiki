@@ -77,21 +77,11 @@ A very simple program for example could display a green diagonal bar on the disp
 replaced by an orange diagonal bar in the opposite direction after one second. Then, after another
 second, we go back to the initial green bar and so on.
 
-The behaviour is shown in this little video 
+The behaviour is shown in this little 
+[video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
 
-[[/images/tvoc/example1.m4v]]
-
-![](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
-
-[Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
-
-
-
-The corresonding program is show here:
+The corresonding program is shown here:
 
 [[/images/tvoc/example1.png]]
-
-https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/swarch.jpg
-
 
 
