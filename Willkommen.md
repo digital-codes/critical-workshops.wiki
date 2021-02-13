@@ -15,5 +15,5 @@ Der CO2-Wert wird nicht vom *tvoc* direkt gemessen, sondern aus den anderen Wert
 
 Die Workshop-Reihe wird voraussichtlich am 12. März 2021 beginnen. Bitte überprüfen Sie das genaue Datum und die Registrierung im ZKM-Kalender.
 
-Derzeit sind wir dabei, alle Anweisungen und sonstigen Details weitere Infos [hier](tvocDe) bereit zu stellen. Das ist noch nicht fertig, also schau wieder vorbei!
+Derzeit sind wir dabei, alle Anleitungen und weitere Infos [hier](tvocDe) bereit zu stellen. Das ist noch nicht fertig, also schau wieder vorbei!
 
