@@ -21,5 +21,5 @@ True CO2 measuring sensors are much more expensive due to the more complication 
 
 The workshop series will probably start on March 12, 2021, but please check the ZKM calendar for exact date and registration.
 
-At present we're in the process to put all instructions and other details in this Wiki on [this page](tvocEn). It's not complete yet, so stay tuned.
+At present we're in the process to put all instructions and other details into this Wiki at [this page](tvocEn). It's not complete yet, so stay tuned.
 
