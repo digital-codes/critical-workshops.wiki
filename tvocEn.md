@@ -17,7 +17,7 @@ Inside, the Atom looks like this:
 [[/images/tvoc/atomInside.jpg]]
 
 We can see a small integrated circuit (*IC* or *chips*), resistors, capactors, 
-the USB connector and some other small components mounted on a 
+the USB connector and some other components mounted on a 
 small *printed cicruit boaord* (PCB). 
 The actual microcontroller is another IC located on the opposite side of the PCB, invisible but similar.
 
