@@ -12,6 +12,13 @@ ESP32 based development kit [Atom Matrix](https://m5stack.com/products/atom-matr
 
 [[/images/tvoc/atom.jpg]]
 
+Inside, the Atom looks like this:
+[[/images/tvoc/atomInside.jpg]]
+
+We can see a few intergrated circuits (*IC*s or *chips*), the USB connector and some other
+small components mounted on a small *printed cicruit boaord* (PCB). The microcontroller IC is located on the opposite side of the PCB, invisible but similar.
+
+
 
 ### TVOC Sensor
 TVOC/eCO2 Gas Sensor Unit [SGP30](https://m5stack.com/products/tvoc-eco2-gas-unit-sgp30)
