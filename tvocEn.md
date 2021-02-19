@@ -13,6 +13,7 @@ ESP32 based development kit [Atom Matrix](https://m5stack.com/products/atom-matr
 [[/images/tvoc/atom.jpg]]
 
 Inside, the Atom looks like this:
+
 [[/images/tvoc/atomInside.jpg]]
 
 We can see a few intergrated circuits (*IC*s or *chips*), the USB connector and some other
