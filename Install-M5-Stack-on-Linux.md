@@ -22,7 +22,7 @@ On the [official download page](https://m5stack.com/pages/download) there are li
     wget "$dlurl" -O "$tmpf"
     unzip -d $HOME/local/m5burner/ "$tmpf"
 
-Here is an improved start script [../bin/m5burner.sh](../bin/m5burner.sh) which works from any location and tries to find the binary, if necessary.
+There is an improved start script in the code repository ([m5burner.sh](https://github.com/digital-codes/critical-workshops/blob/main/bin/m5burner.sh)) which works from any location and tries to find the binary, if necessary.
 Copy it to a location in your $PATH variable.
 
 
