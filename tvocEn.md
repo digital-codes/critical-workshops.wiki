@@ -77,11 +77,36 @@ The UIFlow-Desktop-IDE is the equivalent to the M5Stack server, so you can run t
 
 Arduino-IDE is a completely different kind of tool. While the atom is not an Arduino with respect to physical layout it is software compatible to a large extent. The M5Stack Library gives your Arduino-IDE access to all the features of the atom and the sensors. No *blockly* neither *python* though - but we didn't talk about that anyway yet.
 
-### Slow Intro
-... not yet written ...
+### Standard Intro
 
 
-### Quick Intro
+Follow these steps to *burn* an image/firmware onto the device:
+
+1. connect the ATOM device via USB3-cable to your computer
+2. start m5burner and select the correct COM interface
+3. select the correct device on the left (ATOM with 5x5 LEDs)
+4. select the latest firmware of `UIFlow_Matrix` from the drop down list, at the time of writing version 1.7.2
+    * download
+    * burn, you shhould get
+
+        =================
+         Burn Successfully 
+        =================
+5. open the serial output of the device in the m5burner via *COM Monitor*
+6. restart the device (button at the "left" side, if cable at bottom), look at the end of the boot messages and take a note of your APIKEY, copy&paste it into a document for your reference and later use
+
+        APIKEY: YOURAPIKEY
+7. The device creates a WiFi access point and you need to connect to it via your WiFi. The WiFi is named 'M5-YOURAPIKEY`
+    * Android devices don't like WiFi without internet access and might switch your WiFi connection back to another, known-to-work WiFi: deactivate the option 'Smart network switch' under 'Connections -> WiFi -> Advanced'
+8. Start your browser (you know and use [firefox](https://www.mozilla.org/en-US/firefox/new/) already, right? But for now use the one you have) and connect to IP/URL: [192.168.4.1](http://192.168.4.1/), there select your wifi and configure the password of the wifi
+    * If you get the warning `×_× WiFi connection failed Click here return configure page.`, then try again (password wrong?)
+    * success indicated by `^_^ WiFi connection success Reset device now ..`
+        * reset the ATOM with the button at the side and your ATOM should now connect to your network, indicated at startup by a red glow (*Wifi connecting*), followed by a blue one (*Wifi connection success*). After that the default program shows a green glow.
+9. Go to the web page [flow.m5stack.com](https://flow.m5stack.com/) 
+    * configure YOURAPIKEY in the application - burger menu top right - settings
+
+
+### FastTrack Intro
 ... not yet written ...
 
 ### Example Program
