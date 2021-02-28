@@ -89,9 +89,11 @@ Follow these steps to *burn* an image/firmware onto the device:
     * download
     * burn, you shhould get
 
+        ```
         =================
          Burn Successfully 
         =================
+        ```
 5. open the serial output of the device in the m5burner via *COM Monitor*
 6. restart the device (button at the "left" side, if cable at bottom), look at the end of the boot messages and take a note of your APIKEY, copy&paste it into a document for your reference and later use
 
