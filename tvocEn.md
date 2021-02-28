@@ -72,6 +72,7 @@ The [download page](https://m5stack.com/pages/download) of M5Stack provides a co
 [[/images/tvoc/m5downs.png]]
 
 We need M5Burner, please download and install the version for your operating system. You might also need the CP2104 driver (probably you don't if on Linux). This is all you need if you follow the *easy track*.
+We have more detailed instructions for Linux: [[Install M5 Stack on Linux]].
 
 The UIFlow-Desktop-IDE is the equivalent to the M5Stack server, so you can run the development environment directly on your computer. Please note: we couldn't test this approach yet. So if you get stuck we might not be able to help immediately.
 
