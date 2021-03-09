@@ -1,14 +1,8 @@
----
-tags: oklab
----
-
-# Installation of the M5 Sensor Tools
+# Installation of the M5 Sensor Tools -- Windows
 A working internet connection is mandatory
 Its recommanded to download and unzip the [git repository](https://github.com/digital-codes/critical-workshops/archive/main.zip)
 
-## Windows
-
-### Download software and install drivers
+## Download software and install drivers
 * Download required software from [m5-website](https://m5stack-store.myshopify.com/pages/download)
     * [CP210xDriver](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/drivers/CP210x_VCP_Windows.zip)
     * Extract the CP210x Driver and install them
