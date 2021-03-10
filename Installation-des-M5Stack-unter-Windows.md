@@ -3,9 +3,13 @@ Eine funktionierende Internetverbindung ist erforderlich
 Es wird empfohlen, das [git repository](https://github.com/digital-codes/critical-workshops/archive/main.zip) herunterzuladen und zu entpacken.
 
 ## Softwaredownload und Treiberinstallation
+
 * Download der benötigten Software von der [m5-website](https://m5stack-store.myshopify.com/pages/download)
-    * [CP210xTreiber](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/drivers/CP210x_VCP_Windows.zip)
-    * CP210x-Treiber entpacen und installieren:
+* Drivers for ESP8266 V2 (CP2102) for Windows
+    * [Windows 10](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip) - Windows 10 should be able to automatically download these
+    * [Windows 7/8/8.1](https://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip) - 32-bit version - **not** supporting 64-bit version OS
+    * [~~CP210x Treiber via m5stack~~ (dysfunktionaler Link 2021-03-10)](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/drivers/CP210x_VCP_Windows.zip)
+    * CP210x-Treiber entpacken und installieren:
         * CP210xVCPInstaller_x64_v6.7.0.0 für Win10x64
         * CP210xVCPInstaller_x86_v6.7.0.0 für Win10x32
         * CP210xVCPInstaller_Win7_v5.40.24 für Win7
