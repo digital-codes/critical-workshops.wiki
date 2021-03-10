@@ -5,7 +5,26 @@ Es wird empfohlen, das [git repository](https://github.com/digital-codes/critica
 ## Softwaredownload und Treiberinstallation
 
 * Download der benötigten Software von der [m5-website](https://m5stack-store.myshopify.com/pages/download)
-* Drivers for ESP8266 V2 (CP2102) for Windows
+
+### Treiber für USB2serial
+
+Die Treibersituation ist etwas unübersichtlich, da die von M% angebotenen Treiber für Windows nicht funktionieren (sowohl der Download, als auch die Nutzung mit dem M5 ATOM). Unter Linux findet man heraus, dass dort kein CP2102, sondern von FTDI ein FT232BM verbaut ist, was die Firma wohl noch intern noch gar nicht mitbekommen hat und daher falsch dokumentiert.
+
+```
+New USB device found, idVendor=0403, idProduct=6001, bcdDevice= 5.00
+New USB device strings: Mfr=1, Product=2, SerialNumber=3
+Product: M5stack
+Manufacturer: Hades2001
+SerialNumber: 3156XXXXXX
+ftdi_sio 1-4:1.0: FTDI USB Serial Device converter detected
+Detected FT232BM
+FTDI USB Serial Device converter now attached to ttyUSB0
+```
+
+Daher bitte zuerst mit den FTDI Treibern probieren
+
+
+* Treiber für ESP8266 V2 (CP2102) for Windows
     * [Windows 10](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip) - Windows 10 should be able to automatically download these
     * [Windows 7/8/8.1](https://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip) - 32-bit version - **not** supporting 64-bit version OS
     * [~~CP210x Treiber via m5stack~~ (dysfunktionaler Link 2021-03-10)](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/drivers/CP210x_VCP_Windows.zip)
