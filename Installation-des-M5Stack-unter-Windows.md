@@ -1,0 +1,56 @@
+# Installation des M5 Stack -- Windows
+Eine funktionierende Internetverbindung ist erforderlich
+Es wird empfohlen, das [git repository](https://github.com/digital-codes/critical-workshops/archive/main.zip) herunterzuladen und zu entpacken.
+
+## Softwaredownload und Treiberinstallation
+* Download der benötigten Software von der [m5-website](https://m5stack-store.myshopify.com/pages/download)
+    * [CP210xTreiber](https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/drivers/CP210x_VCP_Windows.zip)
+    * CP210x-Treiber entpacen und installieren:
+        * CP210xVCPInstaller_x64_v6.7.0.0 für Win10x64
+        * CP210xVCPInstaller_x86_v6.7.0.0 für Win10x32
+        * CP210xVCPInstaller_Win7_v5.40.24 für Win7
+    * Überprüfen, ob der Treiber korrekt installiert wurde und COM-Port notieren
+        * <SUPER/WIN+R> und `devmgmt.msc` eingeben, OK klicken (Gerätemanager aufrufen), *Verbindungen (COM & LPT)* anklicken und die Nummer des COM-Ports des seriellen USB-Anschlusses überprüfen.
+        * Wenn einen Fehler angemerkt ist (z. B. Gerät kann nicht gestartet werden, Fehler Coder: 10 etc.), kann die Installation eines alternativen Treibers das Problem lösen. Dazu den [Treiber (FTDI CDM)] (https://www.ftdichip.com/Drivers/CDM/CDM21228_Setup.zip) herunterladen.
+        * Nach der Installation muss auch hier der COM-Port im Gerätemanager herausgesucht werden
+    * [M5Burner](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
+    * [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/UIFlow-Desktop-IDE_Linux.zip)
+* Entpacken und starten Sie den m5Burner
+    * Möglicherweise benötigen Sie MS *.net Framework* 3.5; Windows 10 installiert es normalerweise automatisch, falls nicht, verwenden Sie diesen [Link](https://download.microsoft.com/download/2/0/E/20E90413-712F-438C-988E-FDAA79A8AC3D/dotnetfx35.exe), um die Software herunterzuladen und zu installieren.
+
+### M5Burner
+
+Um den M5 Sensor mit der benötigten Software zu flashen, benötigen Sie den M5Burner
+
+* Starten Sie M5Burner.exe
+* Klicken Sie in der linken Menüleiste auf *ATOM*. 
+* Im mittleren Bildschirm sehen Sie UIFLOW(Matrix) und UIFLOW(lite), klicken Sie auf *Download* im UIFLOW(Matrix) Panel und warten Sie, bis die Firmware vollständig heruntergeladen ist
+* Geben Sie die Zugangsdaten Ihres lokalen WLANs für die Verbindung ein
+* Wählen Sie in der oberen Menüleiste den richtigen COM-Port und die Baudrate (115200 oder 750000)
+* Drücken Sie *BURN* und um das Firmware-Image zu schreiben. 
+* Der Flash-Vorgang ist abgeschlossen, wenn Sie lesen können: *Burn Successfully*
+* Drücken Sie die Taste *Schließen* und beenden Sie das Programm
+
+## UIFlow-Desktop-IDE
+
+* Starten Sie die UIFlow-Desktop-IDE.exe
+* Wählen Sie den entsprechenden COM-Port aus, das Gerät (das mit den Punkten im Viereck), Ihre bevorzugte Sprache und das Farb-Design und drücken Sie den OK-Button
+* Das Programm startet und Sie sollten oben rechts die Meldung *connected* sehen
+* Importiere ein Beispiel (\*.m5f Datei)
+    * Am unteren Rand der UIFLow-Desktop-IDE sehen Sie ein kleines Menü, das den COM-Port anzeigt 
+    * Klicken Sie auf das kleine Ordnersymbol, um eine \*.m5f-Datei zu importieren
+    * Der Explorer öffnet sich, Sie können die aus dem critical-workshops git repo auswählen
+        * Navigieren Sie im Explorer-Fenster zu critical-workshops-main\tvoc\ und wählen Sie *example1.m5f* und klicken Sie auf den OK-Button
+        * Wenn ein Java-Script-Fehlerfenster erscheint, ignorieren Sie es, indem Sie auf die OK-Schaltfläche klicken.
+    * Um den Code in den M5Stack zu schreiben, klicken Sie auf die kleine Schaltfläche, rechts neben der Import-Schaltfläche im unteren Menü.
+    * Das Programm informiert Sie oben rechts, ob alles korrekt übertragen wurde. 
+    * Ihr M5Stack zeigt eine Linie in abwechselnden Farben von Magenta und Grün an. 
+
+## Soft-Reset des Gerätes
+
+* Klicken und halten Sie die schwarze Bildschirmtaste (ganzer Bildschirm), dann drücken Sie die kleine graue Taste an der Seite 
+* Lassen Sie die kleine graue Taste los
+* Wenn die Bildschirm-LED blau leuchtet, lassen Sie die Bildschirmtaste los (Sie befinden sich im USB-Modus)
+* Sie können nun wieder *.m5f-Dateien* von der UIFlow-Desktop-IDE hochladen 
+
+---
