@@ -156,6 +156,12 @@ ESP-YOURAPIKEY.fritz.box has address 192.168.21.149
 
 ## Issues using or configuring
 
+![m5burner message after configuring wifi credentials](images/issuem5b_linux_2021-03-10-cmnet.png)
+
+![m5burner js error](images/issuem5b_linux_2021-03-10-jserr.png)
+
+![m5burner write message, this stalls and config fails](images/issuem5b_linux_2021-03-10-writestall.png)
+
 
 
 
