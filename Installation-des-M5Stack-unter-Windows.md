@@ -21,9 +21,10 @@ Detected FT232BM
 FTDI USB Serial Device converter now attached to ttyUSB0
 ```
 
-Daher bitte zuerst mit den FTDI Treibern probieren
+Daher bitte zuerst mit den FTDI Treibern probieren, danach erst die weiteren:
 
-
+* [FTDI D2XX Treiber Download Seite](https://ftdichip.com/drivers/d2xx-drivers/)
+   * 2021-03-10 ist aktuell: [x64 (64-bit) v.2.12.28](https://www.ftdichip.com/Drivers/CDM/CDM%20v2.12.28%20WHQL%20Certified.zip)
 * Treiber für ESP8266 V2 (CP2102) for Windows
     * [Windows 10](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip) - Windows 10 should be able to automatically download these
     * [Windows 7/8/8.1](https://www.silabs.com/documents/public/software/CP210x_Windows_Drivers.zip) - 32-bit version - **not** supporting 64-bit version OS
