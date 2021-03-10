@@ -154,6 +154,11 @@ export APIKEY=YOURAPIKEY
 host ESP-$APIKEY
 ESP-YOURAPIKEY.fritz.box has address 192.168.21.149
 
+## Issues using or configuring
+
+
+
+
 
 <!-- 
 
