@@ -44,15 +44,20 @@ Daher bitte zuerst mit den FTDI Treibern probieren, danach erst die weiteren:
 
 # Installation von M5Burner und UIFlow
 
-* Download der benötigten Software von der [m5-website](https://m5stack-store.myshopify.com/pages/download)
-    * Direktlink: [M5Burner](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
-    * Direktlink: [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/UIFlow-Desktop-IDE.zip)
+M5 Burner spielt die Basissoftware auf den ATOM, mit UIFlow werden kleine Programme geschrieben, die sich dann auf dem ATOM ausführen lassen.
+
+## M5Burner
+
+### Installation
+
+* Direktlink (2021-03-11): [M5Burner](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
+    * ansonsten: Download der benötigten Software von der [M5 Download Seite](https://m5stack-store.myshopify.com/pages/download)
 * Entpacken und starten Sie den m5Burner
     * Möglicherweise benötigen Sie MS *.net Framework* 3.5; Windows 10 installiert es normalerweise automatisch, falls nicht, verwenden Sie diesen [Link](https://download.microsoft.com/download/2/0/E/20E90413-712F-438C-988E-FDAA79A8AC3D/dotnetfx35.exe), um die Software herunterzuladen und zu installieren.
 
-### M5Burner
+### Firmware installieren (einmalig)
 
-Um den M5 Sensor mit der benötigten Software zu flashen, nutzen Sie den M5Burner
+Um den ATOM mit der benötigten Basis-Software (Firmware) auszustatten, nutzen Sie den M5Burner
 
 * Starten Sie M5Burner.exe
 * Klicken Sie in der linken Menüleiste auf *ATOM*. 
@@ -61,10 +66,21 @@ Um den M5 Sensor mit der benötigten Software zu flashen, nutzen Sie den M5Burne
 * *BURN* drücken, um das Firmware-Image zu schreiben
     * WLAN Zugang wird abgefragt (SSID = Name, Passwort)
         * unter *Configuration* können Sie die Zugangsdaten Ihres lokalen WLANs später noch ändern
-* *Burn Successfully* Meldung: der Flash-Vorgang ist abgeschlossen 
-* Drücken Sie die Taste *Schließen* und beenden Sie das Programm
+* *Burn Successfully* Meldung: der Flash-Vorgang ist abgeschlossen
+* *COM Monitor*: mit dem COM Monitor können Sie Nachrichten des ATOM lesen, bitte einmal starten
+    * drücken Sie Reset (an der Seite) und kopieren bzw. notieren Sie sich den APIKEY
+    * Print-Ausgaben ihrer Programme können Sie später hier verfolgen
+    * die Ausgabe möglichst immer wieder beenden
+        * nur ein Programm kann die serielle Schnittstelle nutzen: wenn Sie in UIFlow arbeiten und Programme raufladen, sollte beim m5burner der Monitor aus sein
+* Drücken Sie die Taste *schließen* und beenden Sie das Programm
 
 ## UIFlow-Desktop-IDE
+
+### Installation UIFlow
+
+* Direktlink (2021-03-11): [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/UIFlow-Desktop-IDE.zip)
+
+### 
 
 * Starten Sie die UIFlow-Desktop-IDE.exe
 * Wählen Sie den entsprechenden COM-Port aus, das Gerät (das mit den Punkten im Viereck), Ihre bevorzugte Sprache und das Farb-Design und drücken Sie den OK-Button
