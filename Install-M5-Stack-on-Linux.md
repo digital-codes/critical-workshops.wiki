@@ -17,7 +17,7 @@ On the [official download page](https://m5stack.com/pages/download) there are li
     # the beta is an older one than the one from download page (at time of writing v 2.0.0 vs. Current: 2.2.4, Lastest: 2.2.7)
     #dlurl="https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/software/M5Burner-Beta-Linux.zip"
     dlurl="https://static-cdn.m5stack.com/resource/software/M5Burner_Linux.zip"
-    tmpf=$(mktemp --tmpdir "m5burner-linux-dl-XXXX.zip"
+    tmpf=$(mktemp --tmpdir "m5burner-linux-dl-XXXX.zip)"
     mkdir -p "$HOME/local/m5burner/"
     wget "$dlurl" -O "$tmpf"
     unzip -d $HOME/local/m5burner/ "$tmpf"
