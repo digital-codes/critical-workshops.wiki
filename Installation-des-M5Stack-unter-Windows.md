@@ -46,7 +46,7 @@ Daher bitte zuerst mit den FTDI Treibern probieren, danach erst die weiteren:
 
 * Download der benötigten Software von der [m5-website](https://m5stack-store.myshopify.com/pages/download)
     * Direktlink: [M5Burner](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
-    * Direktlink: [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
+    * Direktlink: [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/UIFlow-Desktop-IDE.zip)
 * Entpacken und starten Sie den m5Burner
     * Möglicherweise benötigen Sie MS *.net Framework* 3.5; Windows 10 installiert es normalerweise automatisch, falls nicht, verwenden Sie diesen [Link](https://download.microsoft.com/download/2/0/E/20E90413-712F-438C-988E-FDAA79A8AC3D/dotnetfx35.exe), um die Software herunterzuladen und zu installieren.
 
@@ -57,10 +57,11 @@ Um den M5 Sensor mit der benötigten Software zu flashen, nutzen Sie den M5Burne
 * Starten Sie M5Burner.exe
 * Klicken Sie in der linken Menüleiste auf *ATOM*. 
 * Im mittleren Bildschirm sehen Sie UIFLOW(Matrix) und UIFLOW(lite), klicken Sie auf *Download* im UIFLOW(Matrix) Panel und warten Sie, bis die Firmware vollständig heruntergeladen ist
-* Unter *Configuration* geben Sie die Zugangsdaten Ihres lokalen WLANs für die Verbindung ein
-* Wählen Sie in der oberen Menüleiste den richtigen COM-Port und die Baudrate (115200 oder 750000)
-* Drücken Sie *BURN* und um das Firmware-Image zu schreiben. 
-* Der Flash-Vorgang ist abgeschlossen, wenn Sie lesen können: *Burn Successfully*
+* COM-Port wählen und die Baudrate (115200 oder 750000) - in der oberen Menüleiste
+* *BURN* drücken, um das Firmware-Image zu schreiben
+    * WLAN Zugang wird abgefragt (SSID = Name, Passwort)
+        * unter *Configuration* können Sie die Zugangsdaten Ihres lokalen WLANs später noch ändern
+* *Burn Successfully* Meldung: der Flash-Vorgang ist abgeschlossen 
 * Drücken Sie die Taste *Schließen* und beenden Sie das Programm
 
 ## UIFlow-Desktop-IDE
@@ -78,11 +79,10 @@ Um den M5 Sensor mit der benötigten Software zu flashen, nutzen Sie den M5Burne
     * Das Programm informiert Sie oben rechts, ob alles korrekt übertragen wurde. 
     * Ihr M5Stack zeigt eine Linie in abwechselnden Farben von Magenta und Grün an. 
 
-## Soft-Reset des Gerätes
+## Soft-Reset des Gerätes, USB Modus
 
-* Klicken und halten Sie die schwarze Bildschirmtaste (ganzer Bildschirm), dann drücken Sie die kleine graue Taste an der Seite 
-* Lassen Sie die kleine graue Taste los
-* Wenn die Bildschirm-LED blau leuchtet, lassen Sie die Bildschirmtaste los (Sie befinden sich im USB-Modus)
+* Klicken und halten Sie die schwarze Bildschirmtaste (ganzer Bildschirm), dann drücken Sie kurz die kleine graue Taste an der Seite (Reset)
+* Während die Bildschirm-LED blau leuchtet, lassen Sie die Bildschirmtaste los (Sie befinden sich im USB-Modus)
 * Sie können nun wieder *.m5f-Dateien* von der UIFlow-Desktop-IDE hochladen 
 
 ---
