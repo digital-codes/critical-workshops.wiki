@@ -76,12 +76,7 @@ Seitlich am Controller ist ein ausgeklinkter Schalter. Beim Drücken wird der Co
 
 Die gesamte Fläche mit den LEDs ist ebenfalls ein Drucktaster. Man fühlt und hört den Click beim Drücken.
 
-
-[[/images/tvoc/click.m4v]]
-
-
-[Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/click.m4v)
-
+[Click-Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/click.m4v)
 
 Der Controller kann in 3 Betriebsarten starten
 
@@ -95,8 +90,7 @@ Ohne besondere Programmierung der LEDs werden dabei alle LEDs auf rot geschaltet
 Wenn wir auf den LED Taster drücken (und gedrückt lassen) und dabei kurz auf den Reset Knopf, wechselt der Controller in einen
 Auswahlmodus, was durch Farbwechsel grün - blau - rot angezeigt wird. 
 
-
-[[/images/tvoc/selectUsbStart.m4v]]
+[Select-Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/selectUsbStart.m4v)
 
 
 Der Zeitpunkt, zu dem wir den LED Taster loslassen, bestimmt dann die weitere Betriebsart. Zur Arbeit mit M5Flow im USB Modus müssen
