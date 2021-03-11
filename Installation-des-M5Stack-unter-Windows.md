@@ -2,11 +2,15 @@
 Eine funktionierende Internetverbindung ist erforderlich
 Es wird empfohlen, das [git repository](https://github.com/digital-codes/critical-workshops/archive/main.zip) herunterzuladen und zu entpacken.
 
-## Softwaredownload und Treiberinstallation
+# Treiberinstallation
 
-### Treiber für USB2serial
+## Treiber für USB2serial
 
+Achtung: die bei M5 angegebenen Treiber funktionieren eventuell nicht.
+
+<!--
 Die Treibersituation ist etwas unübersichtlich, da die von M5 angebotenen Treiber für Windows nicht funktionieren (sowohl der Download, als auch die Nutzung mit dem M5 ATOM). Unter Linux findet man heraus, dass dort kein CP2102, sondern von FTDI ein FT232BM verbaut ist, was die Firma wohl noch intern noch gar nicht mitbekommen hat und daher falsch dokumentiert.
+-->
 
 ```
 New USB device found, idVendor=0403, idProduct=6001, bcdDevice= 5.00
