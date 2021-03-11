@@ -80,7 +80,7 @@ Die gesamte Fläche mit den LEDs ist ebenfalls ein Drucktaster. Man fühlt und h
 [[/images/tvoc/click.m4v]]
 
 
-[Video](/images/tvoc/click.m4v)
+[Video](https://github.com/digital-codes/critical-workshops/wiki/tvocDe/images/tvoc/click.m4v)
 
 
 Der Controller kann in 3 Betriebsarten starten
