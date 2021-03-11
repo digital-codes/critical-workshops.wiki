@@ -87,6 +87,10 @@ Ohne besondere Programmierung der LEDs werden dabei alle LEDs auf rot geschaltet
 Wenn Sie auf den LED Taster drücken (und gedrückt lassen) und dabei kurz auf den Reset Knopf, wechselt der Controller in einen
 Auswahlmodus, was durch Farbwechsel grün - blau - gelb/violett angezeigt wird. 
 
+<video width="320" height="240" controls>
+  <source src="https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/selectUsbStart.m4v" type="video/mp4">
+</video>
+
 [Select-Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/selectUsbStart.m4v)
 
 Der Zeitpunkt, zu dem Sie den LED Taster loslassen, bestimmt dann die weitere Betriebsart. Zur Arbeit mit UIFlow im USB Modus müssen
