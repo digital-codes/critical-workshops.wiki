@@ -40,7 +40,7 @@ Von links nach rechts gegen den Uhrzeigersinn:
 
 Falls Sie noch nie ein Programm geschrieben haben: Haben Sie keine Angst! Auf unserer *einfachen Strecke* wird es einfacher als Sie vielleicht denken.
 
-Falls Sie bereits mit Arduino oder ähnlichen Dingen vertraut sind: Ja, es gibt auch eine Überholspur. Gehen Sie zur [kurzen Einführung](#Quick Intro), nachdem Sie den Abschnitt [Downloads](#Software-Downloads) erledigt haben.
+Falls Sie bereits mit Arduino oder ähnlichen Dingen vertraut sind: Ja, es gibt auch eine Überholspur. Gehen Sie zur [kurzen Einführung](#Kurze Einführung), nachdem Sie den Abschnitt [Downloads](#Software-Downloads) erledigt haben.
 
 ### Software-Downloads
 Die [Download-Seite](https://m5stack.com/pages/download) von M5Stack bietet einige Programme für alle wichtigen Plattformen (Windows, MacOS und Linux):
