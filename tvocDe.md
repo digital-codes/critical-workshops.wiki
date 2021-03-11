@@ -65,12 +65,9 @@ Zum Start packen wir alle Komponenten aus und verbinden Kontroller, Sensoren und
 Das schwarze USB Kabel wird mit dem Computer verbunden und dann neben das I2C Kabel in den Controller gesteckt. Danach sollten alle LEDs am 
 Controller rot leuchten.
 
-
 [[/images/tvoc/appBoot.jpg]]
 
-
 Seitlich am Controller ist ein ausgeklinkter Schalter. Beim Drücken wird der Controller neu gestartet. Das ist der Reset-Knopf.
-
 
 [[/images/tvoc/resetSwitch.jpg]]
 
@@ -92,6 +89,19 @@ Auswahlmodus, was durch Farbwechsel grün - blau - gelb/violett angezeigt wird.
 
 [Select-Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/selectUsbStart.m4v)
 
-
 Der Zeitpunkt, zu dem wir den LED Taster loslassen, bestimmt dann die weitere Betriebsart. Zur Arbeit mit M5Flow im USB Modus müssen
 wir bei **blau** loslassen. Das LED Feld bleibt dann auch blau. Falls nicht, waren wir zu langsam und versuchen es nochmal.
+
+Wenn die LEDs blau leuchten, können wir die M5Flow IDE starten. Wir wählen die richtige "COM" Schnittstelle und den Controller links in der 
+zweiten Reihe, das ist unser Atom Matrix. 
+
+[[/images/tvoc/m5flow1.png]]
+
+Aber was ist die *"COM" Schnittstelle*? 
+Je nach Rechner und Betriebssystem wird die USB Verbindung zum Controller entweder sofort gefunden, oder nicht. Dann muß noch ein zusätzliches Programm installiert werden, der CP2104 Treiber, wie oben angegeben. Wenn das erledigt ist, sollte im AUswahlfeld bei "COM" 
+etwas zu finden sein. Ggf muss man verschiedene Einstellungen testen, auf "Refresh" clicken und schauen, ob "Connected" angezeigt wird (beides links unten im M5Flow Fenster)
+
+[[/images/tvoc/m5connected.png]]
+
+
+
