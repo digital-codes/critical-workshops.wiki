@@ -84,16 +84,16 @@ Der Controller kann in 3 Betriebsarten starten
 Wenn wir die Controller normal einschalten - also das USB Kabel stecken, starten sie im Anwendungsmode. 
 Ohne besondere Programmierung der LEDs werden dabei alle LEDs auf rot geschaltet, siehe oben.
 
-Wenn wir auf den LED Taster drücken (und gedrückt lassen) und dabei kurz auf den Reset Knopf, wechselt der Controller in einen
+Wenn Sie auf den LED Taster drücken (und gedrückt lassen) und dabei kurz auf den Reset Knopf, wechselt der Controller in einen
 Auswahlmodus, was durch Farbwechsel grün - blau - gelb/violett angezeigt wird. 
 
 [Select-Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/selectUsbStart.m4v)
 
-Der Zeitpunkt, zu dem wir den LED Taster loslassen, bestimmt dann die weitere Betriebsart. Zur Arbeit mit UIFlow im USB Modus müssen
-wir bei **blau** loslassen. Das LED Feld bleibt dann auch blau. Falls nicht, waren wir zu langsam und versuchen es nochmal.
+Der Zeitpunkt, zu dem Sie den LED Taster loslassen, bestimmt dann die weitere Betriebsart. Zur Arbeit mit UIFlow im USB Modus müssen
+wir bei **blau** loslassen. Das LED Feld bleibt dann auch blau. Falls nicht, war es zu schnell oder zu langsam - bitte nochmal versuchen.
 
-Wenn die LEDs blau leuchten, können wir die UIFlow IDE starten. Wir wählen die richtige "COM" Schnittstelle und den Controller links in der 
-zweiten Reihe, das ist unser Atom Matrix. 
+Wenn die LEDs blau leuchten, können Sie die UIFlow IDE starten. Wählen Sie die richtige "COM" Schnittstelle und den Controller links in der 
+zweiten Reihe, das ist der Atom Matrix. 
 
 [[/images/tvoc/m5flow1.png]]
 
@@ -103,13 +103,13 @@ etwas zu finden sein. Ggf muss man verschiedene Einstellungen testen, auf "Refre
 
 [[/images/tvoc/m5connected.png]]
 
-Wenn "Connected" angezeigt wird, sind wir bereit, das erste Programm auf den Controller zu laden. Ein Beispielprogramm findet sich im Repository an [dieser Stelle](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f) (*rechts klicken zum Herunterladen*).
+Wenn "Connected" angezeigt wird, sind Sie bereit, das erste Programm auf den Controller zu laden. Ein Beispielprogramm findet sich im Repository an [dieser Stelle](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f) (*rechts klicken zum Herunterladen*).
 
-Ladet das Programm auf Euren Rechner und öffnet es mit UIFlow über das Menü oben rechts: *Open*
+Laden Sie das Programm auf den Rechner und öffnen Sie es mit UIFlow über das Menü oben rechts: *Open*
 
 [[/images/tvoc/example1.png]]
 
-Das Programm dann auf den Controller geladen, auch über das Menü oben recht mit *Download*. Danach sollte es auf dem Controller 
+Das Programm wird dann auf den Controller geladen, auch über das Menü oben recht mit *Download*. Danach sollte es auf dem Controller 
 ausgeführt werden wie [hier zu sehen](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
 
 Alles weitere machen wir im Workshop.
