@@ -79,11 +79,10 @@ Um den M5 Sensor mit der benötigten Software zu flashen, nutzen Sie den M5Burne
     * Das Programm informiert Sie oben rechts, ob alles korrekt übertragen wurde. 
     * Ihr M5Stack zeigt eine Linie in abwechselnden Farben von Magenta und Grün an. 
 
-## Soft-Reset des Gerätes
+## Soft-Reset des Gerätes, USB Modus
 
-* Klicken und halten Sie die schwarze Bildschirmtaste (ganzer Bildschirm), dann drücken Sie die kleine graue Taste an der Seite 
-* Lassen Sie die kleine graue Taste los
-* Wenn die Bildschirm-LED blau leuchtet, lassen Sie die Bildschirmtaste los (Sie befinden sich im USB-Modus)
+* Klicken und halten Sie die schwarze Bildschirmtaste (ganzer Bildschirm), dann drücken Sie kurz die kleine graue Taste an der Seite (Reset)
+* Während die Bildschirm-LED blau leuchtet, lassen Sie die Bildschirmtaste los (Sie befinden sich im USB-Modus)
 * Sie können nun wieder *.m5f-Dateien* von der UIFlow-Desktop-IDE hochladen 
 
 ---
