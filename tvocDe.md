@@ -49,7 +49,7 @@ Die [Download-Seite](https://m5stack.com/pages/download) von M5Stack bietet eini
 
 Wir benötigen M5Burner. Bitte laden Sie die Version für Ihr Betriebssystem herunter und installieren Sie sie. Möglicherweise benötigen Sie auch den CP2104-Treiber (wahrscheinlich nicht unter Linux). Dies ist alles, was Sie brauchen, wenn Sie dem *einfachen Weg* folgen.
 
-Die UIFlow-Desktop-IDE entspricht dem M5Stack-Server, sodass Sie die Entwicklungsumgebung direkt auf Ihrem Computer ausführen können. Bitte beachten Sie: Wir konnten diesen Ansatz noch nicht testen. Wenn Sie also nicht weiterkommen, können wir Ihnen möglicherweise nicht sofort helfen.
+Die UIFlow-Desktop-IDE entspricht dem M5Stack-Server, sodass Sie die Entwicklungsumgebung direkt auf Ihrem Computer ausführen können. Diese Methode werden wir bevorzugt verwenden, da wir dann nicht unbedingt eine WiFi Verbindung für den Controller benötigen.
 
 Arduino-IDE ist eine völlig andere Art von Werkzeug. Während das Atom in Bezug auf das physikalische Layout kein Arduino ist, ist es weitgehend softwarekompatibel. Die M5Stack-Bibliothek ermöglicht Ihrer Arduino-IDE den Zugriff auf alle Funktionen des Atoms und der Sensoren. Kein *Blockly* und kein *Python* - aber darüber haben wir noch nicht gesprochen.
 
@@ -58,5 +58,42 @@ Arduino-IDE ist eine völlig andere Art von Werkzeug. Während das Atom in Bezug
 
 
 ### Kurze Einführung
-... noch nicht geschrieben ...
+Alle Controller, die vom ZKM verschickt wurden, sind bereits mit dem Startprogramm ausgerüstet. Es kann aber vorkommen, das beim Programmieren etwas schief geht und wir dann mit M5Burner diese Ausgangskonfiguration wieder herstellen müssen. 
 
+Zum Start packen wir alle Komponenten aus und verbinden Kontroller, Sensoren und den I2C Hub über die mitgelieferten Kabel. Diese 4-farbigen Kabel sind zwar unterschiedlich lang, aber sonst gleich. Man muss also nicht aufpassen, welches Kabel in welcher Schachtel war.
+
+Das schwarze USB Kabel wird mit dem Computer verbunden und dann neben das I2C Kabel in den Controller gesteckt. Danach sollten alle LEDs am 
+Controller rot leuchten.
+
+
+[[/images/tvoc/appBoot.jpg]]
+
+
+Seitlich am Controller ist ein ausgeklinkter Schalter. Beim Drücken wird der Controller neu gestartet. Das ist der Reset-Knopf.
+
+
+[[/images/tvoc/resetSwitch.jpg]]
+
+Die gesamte Fläche mit den LEDs ist ebenfalls ein Drucktaster. Man fühlt und hört den Click beim Drücken.
+
+
+[[/images/tvoc/click.m4v]]
+
+Der Controller kann in 3 Betriebsarten starten
+
+  * Netzwerk Mode - zur Verbindung mit M5Flow im Internet
+  * USB Mode - zur Verbindung mit M5Flow per USB
+  * Anwendungsmode - Started die zuletzt programmierte Anwendung
+
+Wenn wir die Controller normal einschalten - also das USB Kabel stecken, starten sie im Anwendungsmode. 
+Ohne besondere Programmierung der LEDs werden dabei alle LEDs auf rot geschaltet, siehe oben.
+
+Wenn wir auf den LED Taster drücken (und gedrückt lassen) und dabei kurz auf den Reset Knopf, wechselt der Controller in einen
+Auswahlmodus, was durch Farbwechsel grün - blau - rot angezeigt wird. 
+
+
+[[/images/tvoc/selectUsbStart.m4v]]
+
+
+Der Zeitpunkt, zu dem wir den LED Taster loslassen, bestimmt dann die weitere Betriebsart. Zur Arbeit mit M5Flow im USB Modus müssen
+wir bei **blau** loslassen. Das LED Feld bleibt dann auch blau. Falls nicht, waren wir zu langsam und versuchen es nochmal.
