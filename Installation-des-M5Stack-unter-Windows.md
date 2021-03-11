@@ -4,8 +4,6 @@ Es wird empfohlen, das [git repository](https://github.com/digital-codes/critica
 
 ## Softwaredownload und Treiberinstallation
 
-* Download der benötigten Software von der [m5-website](https://m5stack-store.myshopify.com/pages/download)
-
 ### Treiber für USB2serial
 
 Die Treibersituation ist etwas unübersichtlich, da die von M5 angebotenen Treiber für Windows nicht funktionieren (sowohl der Download, als auch die Nutzung mit dem M5 ATOM). Unter Linux findet man heraus, dass dort kein CP2102, sondern von FTDI ein FT232BM verbaut ist, was die Firma wohl noch intern noch gar nicht mitbekommen hat und daher falsch dokumentiert.
@@ -37,14 +35,19 @@ Daher bitte zuerst mit den FTDI Treibern probieren, danach erst die weiteren:
         * <SUPER/WIN+R> und `devmgmt.msc` eingeben, OK klicken (Gerätemanager aufrufen), *Verbindungen (COM & LPT)* anklicken und die Nummer des COM-Ports des seriellen USB-Anschlusses überprüfen.
         * Wenn einen Fehler angemerkt ist (z. B. Gerät kann nicht gestartet werden, Fehler Coder: 10 etc.), kann die Installation eines alternativen Treibers das Problem lösen. Dazu den [Treiber (FTDI CDM)] (https://www.ftdichip.com/Drivers/CDM/CDM21228_Setup.zip) herunterladen.
         * Nach der Installation muss auch hier der COM-Port im Gerätemanager herausgesucht werden
-    * [M5Burner](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
-    * [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/UIFlow-Desktop-IDE_Linux.zip)
+
+
+# Installation von M5Burner und UIFlow
+
+* Download der benötigten Software von der [m5-website](https://m5stack-store.myshopify.com/pages/download)
+    * Direktlink: [M5Burner](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
+    * Direktlink: [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/UIFlow-Desktop-IDE_Linux.zip)
 * Entpacken und starten Sie den m5Burner
     * Möglicherweise benötigen Sie MS *.net Framework* 3.5; Windows 10 installiert es normalerweise automatisch, falls nicht, verwenden Sie diesen [Link](https://download.microsoft.com/download/2/0/E/20E90413-712F-438C-988E-FDAA79A8AC3D/dotnetfx35.exe), um die Software herunterzuladen und zu installieren.
 
 ### M5Burner
 
-Um den M5 Sensor mit der benötigten Software zu flashen, benötigen Sie den M5Burner
+Um den M5 Sensor mit der benötigten Software zu flashen, nutzen Sie den M5Burner
 
 * Starten Sie M5Burner.exe
 * Klicken Sie in der linken Menüleiste auf *ATOM*. 
