@@ -112,5 +112,7 @@ Ladet das Programm auf Euren Rechner und öffnet es mit M5Flow über das Menü o
 Das Programm dann auf den Controller geladen, auch über das Menü oben recht mit *Download*. Danach sollte es auf dem Controller 
 ausgeführt werden wie [hier zu sehen](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
 
+Alles weitere machen wir im Workshop.
+
 
 
