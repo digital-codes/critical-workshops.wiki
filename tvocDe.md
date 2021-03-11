@@ -35,7 +35,7 @@ Von links nach rechts gegen den Uhrzeigersinn:
  * Der Atom und die Sensoren
  * Ihr Computer, der mit einem USB-Kabel an den atom angeschlossen ist
    * Ihr Computer muss ein Programm namens *M5Burn* ausführen, das einige grundlegende Dinge mit dem Atom über das USB-Kabel erledigt.
-   * Ihr Computer muss auf dem M5Stack-Server eine Webseite mit dem Namen [*M5Flow*](https://flow.m5stack.com/) öffnen, auf der Sie das Programm für das Atom schreiben können. M5Flow stellt auch eine Verbindung zu Ihrem Atom her - nicht über USB, sondern direkt über das Internet. Dies ist der Grund, warum Ihr Atom auch eine Verbindung zum Internet herstellen muss. Sie müssen es also mit Ihren drahtlosen Anmeldeinformationen versehen. Dies geschieht mit M5Burn. **Klingt kompliziert?** Wir sind da, um zu helfen.
+   * Ihr Computer muss auf dem M5Stack-Server eine Webseite mit dem Namen [*UIFlow*](https://flow.m5stack.com/) öffnen, auf der Sie das Programm für das Atom schreiben können. UIFlow stellt auch eine Verbindung zu Ihrem Atom her - nicht über USB, sondern direkt über das Internet. Dies ist der Grund, warum Ihr Atom auch eine Verbindung zum Internet herstellen muss. Sie müssen es also mit Ihren drahtlosen Anmeldeinformationen versehen. Dies geschieht mit M5Burn. **Klingt kompliziert?** Wir sind da, um zu helfen. Und es gibt eine Alternative mit USB (siehe weiter unten)
  * Der M5Stack-Server bietet Ihnen eine Liste aller Funktionen Ihres Sensorsystems und deren Verwendung. Es kümmert sich auch darum, **Ihr Programm** in ein für den Mikrocontroller geeignetes Format zu übersetzen: Computer lesen Zahlen, während Menschen Buchstaben und Wörter - oder Bilder - lesen.
 
 Falls Sie noch nie ein Programm geschrieben haben: Haben Sie keine Angst! Auf unserer *einfachen Strecke* wird es einfacher als Sie vielleicht denken.
@@ -77,8 +77,8 @@ Die gesamte Fläche mit den LEDs ist ebenfalls ein Drucktaster. Man fühlt und h
 
 Der Controller kann in 3 Betriebsarten starten
 
-  * Netzwerk Mode - zur Verbindung mit M5Flow im Internet
-  * USB Mode - zur Verbindung mit M5Flow per USB
+  * Netzwerk Mode - zur Verbindung mit UIFlow im Internet
+  * USB Mode - zur Verbindung mit UIFlow per USB
   * Anwendungsmode - Started die zuletzt programmierte Anwendung
 
 Wenn wir die Controller normal einschalten - also das USB Kabel stecken, starten sie im Anwendungsmode. 
@@ -89,23 +89,23 @@ Auswahlmodus, was durch Farbwechsel grün - blau - gelb/violett angezeigt wird.
 
 [Select-Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/selectUsbStart.m4v)
 
-Der Zeitpunkt, zu dem wir den LED Taster loslassen, bestimmt dann die weitere Betriebsart. Zur Arbeit mit M5Flow im USB Modus müssen
+Der Zeitpunkt, zu dem wir den LED Taster loslassen, bestimmt dann die weitere Betriebsart. Zur Arbeit mit UIFlow im USB Modus müssen
 wir bei **blau** loslassen. Das LED Feld bleibt dann auch blau. Falls nicht, waren wir zu langsam und versuchen es nochmal.
 
-Wenn die LEDs blau leuchten, können wir die M5Flow IDE starten. Wir wählen die richtige "COM" Schnittstelle und den Controller links in der 
+Wenn die LEDs blau leuchten, können wir die UIFlow IDE starten. Wir wählen die richtige "COM" Schnittstelle und den Controller links in der 
 zweiten Reihe, das ist unser Atom Matrix. 
 
 [[/images/tvoc/m5flow1.png]]
 
 Aber was ist die *"COM" Schnittstelle*? 
 Je nach Rechner und Betriebssystem wird die USB Verbindung zum Controller entweder sofort gefunden, oder nicht. Dann muß noch ein zusätzliches Programm installiert werden, der CP2104 Treiber, wie oben angegeben. Wenn das erledigt ist, sollte im AUswahlfeld bei "COM" 
-etwas zu finden sein. Ggf muss man verschiedene Einstellungen testen, auf "Refresh" clicken und schauen, ob "Connected" angezeigt wird (beides links unten im M5Flow Fenster)
+etwas zu finden sein. Ggf muss man verschiedene Einstellungen testen, auf "Refresh" clicken und schauen, ob "Connected" angezeigt wird (beides links unten im UIFlow Fenster)
 
 [[/images/tvoc/m5connected.png]]
 
 Wenn "Connected" angezeigt wird, sind wir bereit, das erste Programm auf den Controller zu laden. Ein Beispielprogramm findet sich im Repository an [dieser Stelle](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f).
 
-Ladet das Programm auf Euren Rechner und öffnet es mit M5Flow über das Menü oben rechts: *Open*
+Ladet das Programm auf Euren Rechner und öffnet es mit UIFlow über das Menü oben rechts: *Open*
 
 [[/images/tvoc/example1.png]]
 
