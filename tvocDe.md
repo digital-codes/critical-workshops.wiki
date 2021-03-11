@@ -103,7 +103,7 @@ etwas zu finden sein. Ggf muss man verschiedene Einstellungen testen, auf "Refre
 
 [[/images/tvoc/m5connected.png]]
 
-Wenn "Connected" angezeigt wird, sind wir bereit, das erste Programm auf den Controller zu laden. Ein Beispielprogramm findet sich im Repository an [dieser Stelle](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f).
+Wenn "Connected" angezeigt wird, sind wir bereit, das erste Programm auf den Controller zu laden. Ein Beispielprogramm findet sich im Repository an [dieser Stelle](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f) (*rechts klicken zum Herunterladen*).
 
 Ladet das Programm auf Euren Rechner und öffnet es mit UIFlow über das Menü oben rechts: *Open*
 
