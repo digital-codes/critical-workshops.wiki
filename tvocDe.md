@@ -88,7 +88,7 @@ Wenn wir die Controller normal einschalten - also das USB Kabel stecken, starten
 Ohne besondere Programmierung der LEDs werden dabei alle LEDs auf rot geschaltet, siehe oben.
 
 Wenn wir auf den LED Taster drücken (und gedrückt lassen) und dabei kurz auf den Reset Knopf, wechselt der Controller in einen
-Auswahlmodus, was durch Farbwechsel grün - blau - rot angezeigt wird. 
+Auswahlmodus, was durch Farbwechsel grün - blau - gelb/violett angezeigt wird. 
 
 [Select-Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/selectUsbStart.m4v)
 
