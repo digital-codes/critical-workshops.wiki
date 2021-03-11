@@ -103,5 +103,14 @@ etwas zu finden sein. Ggf muss man verschiedene Einstellungen testen, auf "Refre
 
 [[/images/tvoc/m5connected.png]]
 
+Wenn "Connected" angezeigt wird, sind wir bereit, das erste Programm auf den Controller zu laden. Ein Beispielprogramm findet sich im Repository an [dieser Stelle](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f).
+
+Ladet das Programm auf Euren Rechner und öffnet es mit M5Flow über das Menü oben rechts: *Open*
+
+[[/images/tvoc/example1.png]]
+
+Das Programm dann auf den Controller geladen, auch über das Menü oben recht mit *Download*. Danach sollte es auf dem Controller 
+ausgeführt werden wie [hier zu sehen](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
+
 
 
