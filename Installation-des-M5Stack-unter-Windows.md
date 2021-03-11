@@ -45,7 +45,7 @@ Daher bitte zuerst mit den FTDI Treibern probieren, danach erst die weiteren:
 
 * Download der benötigten Software von der [m5-website](https://m5stack-store.myshopify.com/pages/download)
     * Direktlink: [M5Burner](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
-    * Direktlink: [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/UIFlow-Desktop-IDE_Linux.zip)
+    * Direktlink: [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
 * Entpacken und starten Sie den m5Burner
     * Möglicherweise benötigen Sie MS *.net Framework* 3.5; Windows 10 installiert es normalerweise automatisch, falls nicht, verwenden Sie diesen [Link](https://download.microsoft.com/download/2/0/E/20E90413-712F-438C-988E-FDAA79A8AC3D/dotnetfx35.exe), um die Software herunterzuladen und zu installieren.
 
