@@ -3,6 +3,17 @@ A working internet connection is mandatory
 Its recommanded to download and unzip the [git repository](https://github.com/digital-codes/critical-workshops/archive/main.zip)
 
 ## Download software and install drivers
+
+* For Windows: download our bundle [m5-software-w10.zip](https://cloud.ok-lab-karlsruhe.de/index.php/s/Y6Pc9Fz9yYx5KyS) and unzip
+* Run once: driver\1_ftdi\1_CDM1228_Setup.exe
+* optionally (only, if needed later) see: driver\2_dotnet driver\3_optional_CP210x
+* Create shortcuts somewhere (Desktop?) to start these programs:
+    * uiflow\bin\UIFlow-Desktop-IDE.exe
+    * m5burner\bin\M5burner.exe
+
+
+<!---
+
 * Download required software from [m5-website](https://m5stack-store.myshopify.com/pages/download)
 * Drivers for ESP8266 V2 (CP2102) for Windows
     * [Windows 10](https://www.silabs.com/documents/public/software/CP210x_Universal_Windows_Driver.zip) - Windows 10 should be able to automatically download these
@@ -20,6 +31,10 @@ Its recommanded to download and unzip the [git repository](https://github.com/di
     * [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/UIFlow-Desktop-IDE_Linux.zip)
 * Extract and start the m5Burner
     * You might need MS *.net Framework* 3.5; Win10 usually installs it automatically, if not use this [link](https://download.microsoft.com/download/2/0/E/20E90413-712F-438C-988E-FDAA79A8AC3D/dotnetfx35.exe) to download the software and install it.
+
+-->
+
+
 
 ### M5Burner
 
