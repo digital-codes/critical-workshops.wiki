@@ -72,6 +72,21 @@ Um den ATOM mit der benötigten Basis-Software (Firmware) auszustatten, nutzen S
     * Print-Ausgaben ihrer Programme können Sie später hier verfolgen
     * die Ausgabe möglichst immer wieder beenden
         * nur ein Programm kann die serielle Schnittstelle nutzen: wenn Sie in UIFlow arbeiten und Programme raufladen, sollte beim m5burner der Monitor aus sein
+
+```
+[...]
+       _  __ _               
+ _   _(_)/ _| | _____      __
+| | | | | |_| |/ _ \ \ /\ / /
+| |_| | |  _| | (_) \ V  V / 
+ \__,_|_|_| |_|\___/ \_/\_/  
+
+APIKEY: YOURAPIKEY
+MicroPython d8113bc60-dirty on 2021-01-22; M5Stack with ESP32
+Type "help()" for more information.
+>>> 
+```
+
 * Drücken Sie die Taste *schließen* und beenden Sie das Programm
 
 ## UIFlow-Desktop-IDE
