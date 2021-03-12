@@ -2,13 +2,24 @@
 Eine funktionierende Internetverbindung ist erforderlich
 Es wird empfohlen, das [git repository](https://github.com/digital-codes/critical-workshops/archive/main.zip) herunterzuladen und zu entpacken.
 
+# Installation Treiber und Software
+
+* Für Windows: Download unseres Archivs [m5-software-w10.zip](https://cloud.ok-lab-karlsruhe.de/index.php/s/Y6Pc9Fz9yYx5KyS) entzippen
+* Einmal ausführen: driver\1_ftdi\1_CDM1228_Setup.exe
+* optional (nur, wenn später nötig) schau in: driver\2_dotnet driver\3_optional_CP210x
+* Erzeuge dir Verknüpfungen irgendwo (Desktop?) zum Start dieser Programme:
+    * `uiflow\UIFlow-Desktop-IDE.exe`
+    * `m5burner\M5burner.exe`
+
+<!--
+
 # Treiberinstallation
 
 ## Treiber für USB2serial
 
 Achtung: die bei M5 angegebenen Treiber funktionieren eventuell nicht, weil das Gerät/die Hardware inzwischen geändert wurde.
 
-<!--
+
 Die Treibersituation ist etwas unübersichtlich, da die von M5 angebotenen Treiber für Windows nicht funktionieren (sowohl der Download, als auch die Nutzung mit dem M5 ATOM). Unter Linux findet man heraus, dass dort kein CP2102, sondern von FTDI ein FT232BM verbaut ist, was die Firma wohl noch intern noch gar nicht mitbekommen hat und daher falsch dokumentiert.
 
 
@@ -46,23 +57,13 @@ M5 Burner spielt die Basissoftware auf den ATOM, mit UIFlow werden kleine Progra
 
 ## M5Burner
 
-### Installation
-
-* Für Windows: download unser Archiv [m5-software-w10.zip](https://cloud.ok-lab-karlsruhe.de/index.php/s/Y6Pc9Fz9yYx5KyS) und entzippe
-* Einmal ausführen: driver\1_ftdi\1_CDM1228_Setup.exe
-* optional (nur, wenn später nötig) schau in: driver\2_dotnet driver\3_optional_CP210x
-* Erzeuge dir Verknüpfungen irgendwo (Desktop?) zum Start dieser Programme:
-    * `uiflow\UIFlow-Desktop-IDE.exe`
-    * `m5burner\M5burner.exe`
-
--->
-
-<!--
 
 * Direktlink (2021-03-11): [M5Burner](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
     * ansonsten: Download der benötigten Software von der [M5 Download Seite](https://m5stack-store.myshopify.com/pages/download)
 * Entpacken und starten Sie den m5Burner
     * Möglicherweise benötigen Sie MS *.net Framework* 3.5; Windows 10 installiert es normalerweise automatisch, falls nicht, verwenden Sie diesen [Link](https://download.microsoft.com/download/2/0/E/20E90413-712F-438C-988E-FDAA79A8AC3D/dotnetfx35.exe), um die Software herunterzuladen und zu installieren.
+
+-->
 
 ### Firmware installieren (einmalig)
 
@@ -100,11 +101,14 @@ Type "help()" for more information.
 
 ## UIFlow-Desktop-IDE
 
+<!--
 ### Installation UIFlow
 
 * Direktlink (2021-03-11): [UIFlow-Desktop-IDE](https://static-cdn.m5stack.com/resource/software/UIFlow-Desktop-IDE.zip)
 
-### 
+### Nutzung UIFLow
+
+-->
 
 * Starten Sie die UIFlow-Desktop-IDE.exe
 * Wählen Sie den entsprechenden COM-Port aus, das Gerät (das mit den Punkten im Viereck), Ihre bevorzugte Sprache und das Farb-Design und drücken Sie den OK-Button
