@@ -39,8 +39,6 @@ Daher bitte zuerst mit den FTDI Treibern probieren, danach erst die weiteren:
         * Wenn einen Fehler angemerkt ist (z. B. Gerät kann nicht gestartet werden, Fehler Coder: 10 etc.), kann die Installation eines alternativen Treibers das Problem lösen. Dazu den [Treiber (FTDI CDM)] (https://www.ftdichip.com/Drivers/CDM/CDM21228_Setup.zip) herunterladen.
         * Nach der Installation muss auch hier der COM-Port im Gerätemanager herausgesucht werden
 
--->
-
 
 # Installation von M5Burner und UIFlow
 
@@ -56,6 +54,8 @@ M5 Burner spielt die Basissoftware auf den ATOM, mit UIFlow werden kleine Progra
 * Erzeuge dir Verknüpfungen irgendwo (Desktop?) zum Start dieser Programme:
     * `uiflow\UIFlow-Desktop-IDE.exe`
     * `m5burner\M5burner.exe`
+
+-->
 
 <!--
 
