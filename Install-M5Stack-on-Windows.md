@@ -41,12 +41,31 @@ Its recommanded to download and unzip the [git repository](https://github.com/di
 To flash the M5 Sensor with the required software, you need the M5Burner
 
 * Start M5Burner.exe
-* In the left menu bar, click *ATOM* 
-* In the center screen, you see UIFLOW(Matrix) and UIFLOW(lite), click *Download* in the UIFLOW(matrix) panel and wait until the firmware is downloaded completely
-* At the top menu bar, choose the correct COM port and baud rate (115200 or 750000)
-* Pess *BURN* and to write the firmare image. 
-* Type in the credentials of your local wifi for connection
-* The flash process is completed when you can read: *Burn Successfully*
+* select *ATOM* in the left menu bar 
+* *download* within *UIFLOW(Matrix)*  
+* COM port and baud rate (115200 or 750000) settings at the top menu bar 
+* Press *BURN* and to write the firmware image 
+    * Type in the credentials of your local WiFi connection
+* *Burn Successfully* means: the flash process is completed
+* *COM Monitor*, open on top right
+    * reset ATOM
+    * watch boot messages
+    * copy and take a note of the printed YOURAPIKEY 
+
+```
+[...]
+       _  __ _               
+ _   _(_)/ _| | _____      __
+| | | | | |_| |/ _ \ \ /\ / /
+| |_| | |  _| | (_) \ V  V / 
+ \__,_|_|_| |_|\___/ \_/\_/  
+
+APIKEY: YOURAPIKEY
+MicroPython d8113bc60-dirty on 2021-01-22; M5Stack with ESP32
+Type "help()" for more information.
+>>> 
+```
+
 * Press the *close* button and exit the program
 
 ## UIFlow-Desktop-IDE
