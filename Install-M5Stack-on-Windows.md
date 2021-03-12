@@ -28,9 +28,9 @@ To flash the M5 Sensor with the required software, you need the M5Burner
 * Start M5Burner.exe
 * In the left menu bar, click *ATOM* 
 * In the center screen, you see UIFLOW(Matrix) and UIFLOW(lite), click *Download* in the UIFLOW(matrix) panel and wait until the firmware is downloaded completely
-* Type in the credentials of your local wifi for connection
 * At the top menu bar, choose the correct COM port and baud rate (115200 or 750000)
 * Pess *BURN* and to write the firmare image. 
+* Type in the credentials of your local wifi for connection
 * The flash process is completed when you can read: *Burn Successfully*
 * Press the *close* button and exit the program
 
