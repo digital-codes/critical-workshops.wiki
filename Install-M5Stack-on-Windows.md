@@ -8,8 +8,8 @@ Its recommanded to download and unzip the [git repository](https://github.com/di
 * Run once: driver\1_ftdi\1_CDM1228_Setup.exe
 * optionally (only, if needed later) see: driver\2_dotnet driver\3_optional_CP210x
 * Create shortcuts somewhere (Desktop?) to start these programs:
-    * uiflow\bin\UIFlow-Desktop-IDE.exe
-    * m5burner\bin\M5burner.exe
+    * uiflow\UIFlow-Desktop-IDE.exe
+    * m5burner\M5burner.exe
 
 
 <!---
