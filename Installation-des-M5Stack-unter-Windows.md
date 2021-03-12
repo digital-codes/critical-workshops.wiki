@@ -22,8 +22,6 @@ ftdi_sio 1-4:1.0: FTDI USB Serial Device converter detected
 Detected FT232BM
 FTDI USB Serial Device converter now attached to ttyUSB0
 ```
--->
-
 Daher bitte zuerst mit den FTDI Treibern probieren, danach erst die weiteren:
 
 * [FTDI D2XX Treiber Download Seite](https://ftdichip.com/drivers/d2xx-drivers/)
@@ -41,6 +39,8 @@ Daher bitte zuerst mit den FTDI Treibern probieren, danach erst die weiteren:
         * Wenn einen Fehler angemerkt ist (z. B. Gerät kann nicht gestartet werden, Fehler Coder: 10 etc.), kann die Installation eines alternativen Treibers das Problem lösen. Dazu den [Treiber (FTDI CDM)] (https://www.ftdichip.com/Drivers/CDM/CDM21228_Setup.zip) herunterladen.
         * Nach der Installation muss auch hier der COM-Port im Gerätemanager herausgesucht werden
 
+-->
+
 
 # Installation von M5Burner und UIFlow
 
@@ -49,6 +49,15 @@ M5 Burner spielt die Basissoftware auf den ATOM, mit UIFlow werden kleine Progra
 ## M5Burner
 
 ### Installation
+
+* Für Windows: download unser Archiv [m5-software-w10.zip](https://cloud.ok-lab-karlsruhe.de/index.php/s/Y6Pc9Fz9yYx5KyS) und entzippe
+* Einmal ausführen: driver\1_ftdi\1_CDM1228_Setup.exe
+* optional (nur, wenn später nötig) schau in: driver\2_dotnet driver\3_optional_CP210x
+* Erzeuge dir Verknüpfungen irgendwo (Desktop?) zum Start dieser Programme:
+    * `uiflow\UIFlow-Desktop-IDE.exe`
+    * `m5burner\M5burner.exe`
+
+<!--
 
 * Direktlink (2021-03-11): [M5Burner](https://static-cdn.m5stack.com/resource/software/M5Burner.zip)
     * ansonsten: Download der benötigten Software von der [M5 Download Seite](https://m5stack-store.myshopify.com/pages/download)
