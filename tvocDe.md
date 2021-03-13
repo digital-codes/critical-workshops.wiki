@@ -118,5 +118,14 @@ ausgeführt werden wie [hier zu sehen](https://raw.githubusercontent.com/wiki/di
 
 Alles weitere machen wir im Workshop.
 
+Examples:
+loop + sleep: example1
+Sensor loop, nested + elsif
+Sensor loop with variable
+Sensor network, needs wifi settings and token
 
+uiflow: (re)start AFTER driver installation
+mac: installation rights (settings)
+black after download: reset/reconnect usb + bootSelect action => blue
+  * probably due to invalid network config
 
