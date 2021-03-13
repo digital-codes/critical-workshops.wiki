@@ -165,9 +165,9 @@ Arduino IDE is a completely different type of tool. While the Atom is not an Ard
 
  * [PDF with extensive description](https://flow.m5stack.com/download/M5GO_User_Manual_en.pdf)
 
- * [Firmware Update Video](https://m5stack.oss-cn-shenzhen.aliyuncs.com/video/%E6%95%99%E7%A8%8B/Firmware%20Upgrade/A1%20-%20Firmware%20Upgrade .mp4)
+ * [Firmware Update Video](https://m5stack.oss-cn-shenzhen.aliyuncs.com/video/%E6%95%99%E7%A8%8B/Firmware%20Upgrade/A1%20-%20Firmware%20Upgrade.mp4)
 
- * [IDE Video](https://m5stack.oss-cn-shenzhen.aliyuncs.com/video/%E6%95%99%E7%A8%8B/UIFlow%20Desktop-IDE/UIFlow%20Desktop-IDE%20Tutorials .mp4)
+ * [IDE Video](https://m5stack.oss-cn-shenzhen.aliyuncs.com/video/%E6%95%99%E7%A8%8B/UIFlow%20Desktop-IDE/UIFlow%20Desktop-IDE%20Tutorials.mp4)
 
 Attention: This information is partly for a different controller than the Atom Matrix and only in English. 
 
