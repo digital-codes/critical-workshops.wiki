@@ -114,7 +114,9 @@ zweiten Reihe, das ist der Atom Matrix.
 
 Aber was ist die *"COM" Schnittstelle*? 
 Je nach Rechner und Betriebssystem wird die USB Verbindung zum Controller entweder sofort gefunden, oder nicht. Dann muß noch ein zusätzliches Programm installiert werden, der CP2104 Treiber, wie oben angegeben. Wenn das erledigt ist, sollte im AUswahlfeld bei "COM" 
-etwas zu finden sein. Ggf muss man verschiedene Einstellungen testen, auf "Refresh" clicken und schauen, ob "Connected" angezeigt wird (beides links unten im UIFlow Fenster)
+etwas zu finden sein. Ggf muss man verschiedene Einstellungen testen, auf "Refresh" clicken und schauen, ob "Connected" angezeigt wird (beides links unten im UIFlow Fenster).
+
+Bitte starten Sie die UIFlow IDE neu, nachdem Sie den Treiber für die COM Schnittstelle installiert und den Controller per USB angeschlossen haben. Evtl ist auch ein Neustart Ihres Computers nötig.
 
 [[/images/tvoc/m5connected.png]]
 
@@ -131,7 +133,8 @@ Wenn das funktioniert, können Sie noch mit weiteren grundlegene Beispielen arbe
 
 ### Beispiele
 **Configuration des Systems**
-Beim Erstellen eines neuen Programms in UIFlow müssen nebem dem richtigen Controll (Atom Matrix) noch die beiden Sensoren konfiguriert werden. Dies erfolgt im linken Panel durch hinzufügen der entsprechenden **Units**, beim großen **+**-Zeichen.
+
+Beim Erstellen eines neuen Programms in UIFlow müssen nebem dem richtigen Controller *Atom Matrix* noch die beiden Sensoren konfiguriert werden. Dies erfolgt im linken Panel durch hinzufügen der entsprechenden **Units**, beim großen **+**-Zeichen.
 
 [[/images/tvoc/tvoc-add-unit.png]]
 
@@ -152,6 +155,7 @@ Beim *TVOC* Sensor werden vergleichbare Funktionen angeboten. Die Ansteuerung f�
 [[/images/tvoc/tvoc-bps-leds.png]]
 
 Die anderen Features, die in folgenden Beispielen verwendet werden, sind weiter unten in den Kategorien 
+
  * Logic
  * Math
  * Loops
@@ -160,10 +164,11 @@ Die anderen Features, die in folgenden Beispielen verwendet werden, sind weiter 
 
 Mit etwas Auspropieren finden Sie sich sicher zurecht.
 
-Beachten Sie bitte, dass alle Funktionen, die Sie zum Programm hinzufügen, einen zusammenhängenden Block bilden müssen, der unterhalb des gelben **SETUP** Symbold eingefügt wird (das gilt jedenfalls für die einfachen Beispiele hier zu Beginn).
+Beachten Sie bitte, dass alle Funktionen, die Sie zum Programm hinzufügen, einen zusammenhängenden Block bilden müssen, der unterhalb des gelben **SETUP** Symbols eingefügt wird (das gilt jedenfalls für die einfachen Beispiele hier zu Beginn).
 
 
 **Auslesen des Temparatur Sensors**
+
 Der Sensor soll nicht nur einmal ausgelesen werden, sondern dauerhaft. Dazu benötigen Sie eine *While*-Schleife aus dem *Loop*s. Fügen Sie als Bedingung das einfache *True* Symbol aus der Kategorie *Logic* ein.
 Innerhalb der Schleife lesen Sie den Sensor aus und zeigen je nach Temperatur unterschiedliche Farbmuster auf der LED Matrix an. Im Beispiel sind folgende Bereiche vorgesehen:
  * <20°
@@ -198,7 +203,6 @@ Notes:
 
 Sensor network, needs wifi settings and token
 
-uiflow: (re)start AFTER driver installation
 mac: installation rights (settings)
 black after download: reset/reconnect usb + bootSelect action => blue
   * probably due to invalid network config
