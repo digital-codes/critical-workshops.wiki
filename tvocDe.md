@@ -131,7 +131,7 @@ ausgeführt werden wie [hier zu sehen](https://raw.githubusercontent.com/wiki/di
 
 Wenn das funktioniert, können Sie noch mit weiteren grundlegene Beispielen arbeiten, bevor Sie Ihre ganz eigenen Programme entwickeln:
 
-### Beispiele
+### Grundlegende Beispiele
 **Configuration des Systems**
 
 Beim Erstellen eines neuen Programms in UIFlow müssen nebem dem richtigen Controller *Atom Matrix* noch die beiden Sensoren konfiguriert werden. Dies erfolgt im linken Panel durch hinzufügen der entsprechenden **Units**, beim großen **+**-Zeichen.
@@ -199,7 +199,7 @@ Laden Sie jetzt das Programm *tvoc-loop* aus dem Code-Repository auf Ihren Contr
 
 Der *TVOC* Sensor bietet nicht nur 2, sondern 8 Werte an. Im Moment ist aber nur der *eCO2*-Wert von Interesse. Die übrigen Werte können aus dem [Datenblatt](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/9_Gas_Sensors/Datasheets/Sensirion_Gas_Sensors_Datasheet_SGP30.pdf) des Sensors beim Hersteller Sensirion abgeleitet werden. Die Beschreibung von M5Stack enthält leider nicht alle Angaben.
 
-Die Benutzung erfolgt analog zum Temperatursensor. Der vom Sensor berechnete *eCO2* Wert entspricht ungefähr dem CO2 Gehalt in der Raumluft undwird in *ppm* (parts per million) angegeben. Vom CO2-Anteil kann auf das Raumklima geschlossen werden. Üblicherweise liegt der CO2-Gehalt bei etwas 400ppm. Weniger als 300ppm deuten auf einen Defekt des Sensors oder falsche Programmierung hin. Der "grüne Bereich" liegt etwa zwischen 400 und 800-1000ppm. Wie schnell es darüber hinaus "schlecht" wird, ist etwas schwierig zu definieren. Wir verweisen z.B. auf den Bericht des [Umweltbundesamtes](https://www.umweltbundesamt.de/sites/default/files/medien/pdfs/kohlendioxid_2008.pdf). Zitat:
+Die Benutzung erfolgt analog zum Temperatursensor. Der vom Sensor berechnete *eCO2* Wert entspricht ungefähr dem CO2 Gehalt in der Raumluft und wird in *ppm* (parts per million) angegeben. Vom CO2-Anteil kann auf das Raumklima geschlossen werden. Üblicherweise liegt der CO2-Gehalt bei etwas 400ppm. Weniger als 300ppm deuten auf einen Defekt des Sensors oder falsche Programmierung hin. Der "grüne Bereich" liegt etwa zwischen 400 und 800-1000ppm. Wie schnell es darüber hinaus "schlecht" wird, ist etwas schwierig zu definieren. Wir verweisen z.B. auf den Bericht des [Umweltbundesamtes](https://www.umweltbundesamt.de/sites/default/files/medien/pdfs/kohlendioxid_2008.pdf). Zitat:
 
 > In Finnland  beträgt  die  maximal  zulässige  CO2-Konzentration in der Innenraumluft bei üblichen Wetterbedingungen 1200 ppm. Die norwegischen  und  schwedischen  Richtlinien  sehen  für  Wohnräume,  Schulen  und   Büroräume eine maximale CO2-Konzen-tration von 1000 ppm vor.
 
@@ -209,6 +209,25 @@ Der TVOC Sensor reagiert recht empfinglich auf Anblasen, die Werte gehen dabei t
 
 Sie sind jetzt in der Lage, die grundlegende Werte *CO2* und *Temperatur* aus den beiden Sensoren auszulesen, die Werte bestimmten Bereichen zuzuordnen und eine passende Anzeige auf der LED Matrix zu realsiieren.
 
+### Fortgeschrittenes Beispiel
+**Sie benötigen hierfür die Zugangsdaten Ihres WLANs und ein Token aus dem Workshop**
+
+Der *Atom Matrix* Controller hat nicht nur eine LED ANzeige, sondern kann auch üner Ihr WLAN 
+eine Internetverbindung herstellen, über die Sie die Sensordaten zu einem Server schicken können.
+
+Wir haben dafür ein öffentliches [*Dashboard*](https://viz.ok-lab-karlsruhe.de/d/iTuIj08Mk/workshop?orgId=1) eingerichtet.
+Wenn Sie im Workshop ein Token und eine Nummer dazu erhalten haben, sehen Sie Ihre Sensordaten dort unter dieser Nummer.
+
+[[/images/tvoc/tvoc-dashboard.png]]
+
+Das Programm liest in einer Schelife die beiden Werte aus und überträgt sie mit einem *HTTP POST Request* an den OK Lab Server.
+
+[[/images/tvoc/tvoc-net.png]]
+
+Sie müssen nur Ihre WLAN Zugangsdaten und das Token eintragen. Falls Fehler auftreten, können Sie anhand der Farbcodierung
+heruasfinden, an welcher Stelle das Problem liegt. Wenn alles klappt, sollte die Anzeige zwischen blau-grün (Start der Übertragung) und grün (Übertragung abgeschlossen) pedeln. Die Wartezeit ist auf 15 Minuten voreingestellt. Sie sollten diesen Wert nicht dauerhaft herabsetzen.
+
+Den Code *tvoc-net* finden Sie im Code-Repository.
 
 
 
