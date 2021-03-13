@@ -129,7 +129,7 @@ Laden Sie das Programm auf den Rechner und öffnen Sie es mit UIFlow über das M
 
 [[/images/tvoc/example1.png]]
 
-Das Programm wird dann auf den Controller geladen, auch über das Menü oben recht mit *Download*. Danach sollte es auf dem Controller 
+Das Programm wird dann auf den Controller geladen, auch über das Menü oben rechts mit *Download*. Danach sollte es auf dem Controller 
 ausgeführt werden wie [hier zu sehen](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
 
 Wenn das funktioniert, können Sie noch mit weiteren grundlegene Beispielen arbeiten, bevor Sie Ihre ganz eigenen Programme entwickeln:
@@ -142,9 +142,9 @@ Die oben beschriebene Methode zur Auswahl des USB-Modus sollte trotzdem funktion
 
 
 ### Grundlegende Beispiele
-**Configuration des Systems**
+**Konfiguration des Systems**
 
-Beim Erstellen eines neuen Programms in UIFlow müssen nebem dem richtigen Controller *Atom Matrix* noch die beiden Sensoren konfiguriert werden. Dies erfolgt im linken Panel durch hinzufügen der entsprechenden **Units**, beim großen **+**-Zeichen.
+Beim Erstellen eines neuen Programms in UIFlow müssen nebem dem richtigen Controller *Atom Matrix* noch die beiden Sensoren konfiguriert werden. Dies erfolgt im linken Panel durch hinzufügen der entsprechenden **Units**, beim großen **+** Zeichen.
 
 [[/images/tvoc/tvoc-add-unit.png]]
 
@@ -160,7 +160,7 @@ Für jeden der beiden Sensoren werden dann beim Anklicken verschiedene Funktione
 
 [[/images/tvoc/tvoc-bps-functions.png]]
 
-Beim *TVOC* Sensor werden vergleichbare Funktionen angeboten. Die Ansteuerung für die LEDs finden Sie bei *Hardwares-RGB*.
+Beim *TVOC* Sensor werden vergleichbare Funktionen angeboten. Die Ansteuerung für die LEDs finden Sie bei *Hardwares*/*RGB*.
 
 [[/images/tvoc/tvoc-leds.png]]
 
@@ -217,7 +217,7 @@ Der TVOC Sensor reagiert recht empfinglich auf Anblasen, die Werte gehen dabei t
 
 **Zusammenfassung**
 
-Sie sind jetzt in der Lage, die grundlegende Werte *CO2* und *Temperatur* aus den beiden Sensoren auszulesen, die Werte bestimmten Bereichen zuzuordnen und eine passende Anzeige auf der LED Matrix zu realsiieren.
+Sie sind jetzt in der Lage, die grundlegende Werte *CO2* und *Temperatur* aus den beiden Sensoren auszulesen, die Werte bestimmten Bereichen zuzuordnen und eine passende Anzeige auf der LED Matrix zu realisieren.
 
 ### Fortgeschrittenes Beispiel
 **Sie benötigen hierfür die Zugangsdaten Ihres WLANs und ein Token aus dem Workshop**
