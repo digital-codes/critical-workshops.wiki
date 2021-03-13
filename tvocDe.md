@@ -229,7 +229,7 @@ heruasfinden, an welcher Stelle das Problem liegt. Wenn alles klappt, sollte die
 
 Den Code *tvoc-net* finden Sie im Code-Repository.
 
-
+**Achtung**: Wenn die WLAN-Zugangsdaten nicht korrekt sind, wird der Verbindungsaufbau sehr oft wiederholt. In dieser Zeit findet keine LED Anzeige statt. Falls Sie nach der Programmierung gar keine Anzeige sehen, ist vermutlich das WLAN nicht richtig konfiguriert. 
 
 Alles weitere machen wir im Workshop.
 
