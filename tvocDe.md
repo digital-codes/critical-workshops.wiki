@@ -38,9 +38,9 @@ Von links nach rechts gegen den Uhrzeigersinn:
    * Ihr Computer muss auf dem M5Stack-Server eine Webseite mit dem Namen [*UIFlow*](https://flow.m5stack.com/) öffnen, auf der Sie das Programm für das Atom schreiben können. UIFlow stellt auch eine Verbindung zu Ihrem Atom her - nicht über USB, sondern direkt über das Internet. Dies ist der Grund, warum Ihr Atom auch eine Verbindung zum Internet herstellen muss. Sie müssen es also mit Ihren drahtlosen Anmeldeinformationen versehen. Dies geschieht mit M5Burn. **Klingt kompliziert?** Wir sind da, um zu helfen. Und es gibt eine Alternative mit USB (siehe weiter unten)
  * Der M5Stack-Server bietet Ihnen eine Liste aller Funktionen Ihres Sensorsystems und deren Verwendung. Es kümmert sich auch darum, **Ihr Programm** in ein für den Mikrocontroller geeignetes Format zu übersetzen: Computer lesen Zahlen, während Menschen Buchstaben und Wörter - oder Bilder - lesen.
 
-Falls Sie noch nie ein Programm geschrieben haben: Haben Sie keine Angst! Auf unserer *einfachen Strecke* wird es einfacher als Sie vielleicht denken.
+Falls Sie noch nie ein Programm geschrieben haben: Haben Sie keine Angst! Wir erklären *alles ganz einfach*.
 
-Falls Sie bereits mit Arduino oder ähnlichen Dingen vertraut sind: Ja, es gibt auch eine Überholspur. Gehen Sie zur [kurzen Einführung](#Kurze Einführung), nachdem Sie den Abschnitt [Downloads](#Software-Downloads) erledigt haben.
+Falls Sie bereits mit Arduino oder ähnlichen Dingen vertraut sind: Ja, es gibt auch eine Überholspur: In der UIFlow IDE gibt es die Möglichkeit, den *Python-Code* umzuschalten. Schauen Sie sich das mit dem Beispielcode aus der  [Einführung](#Einführung) an. Danach können Sie direkt in Python programmieren, nachdem Sie den Abschnitt [Downloads](#Software-Downloads) erledigt haben.
 
 ### Software-Downloads
 Die [Download-Seite](https://m5stack.com/pages/download) von M5Stack bietet einige Programme für alle wichtigen Plattformen (Windows, MacOS und Linux):
@@ -53,11 +53,22 @@ Die UIFlow-Desktop-IDE entspricht dem M5Stack-Server, sodass Sie die Entwicklung
 
 Arduino-IDE ist eine völlig andere Art von Werkzeug. Während das Atom in Bezug auf das physikalische Layout kein Arduino ist, ist es weitgehend softwarekompatibel. Die M5Stack-Bibliothek ermöglicht Ihrer Arduino-IDE den Zugriff auf alle Funktionen des Atoms und der Sensoren. Kein *Blockly* und kein *Python* - aber darüber haben wir noch nicht gesprochen.
 
-### Ausführliche Einführung
-... noch nicht geschrieben ...
+**Weitere Infos und Anleitungen finden Sie bei M5Stack**
+
+ * [Quick Start](https://docs.m5stack.com/#/en/quick_start/atom/atom_quick_start_uiflow)
+
+ * [RGB](https://docs.m5stack.com/#/en/uiflow/hardware?id=rgb)
+
+ * [PDF mit umfangreicher Beschreibung](https://flow.m5stack.com/download/M5GO_User_Manual_en.pdf)
+
+ * [Firmware Update Video](https://m5stack.oss-cn-shenzhen.aliyuncs.com/video/%E6%95%99%E7%A8%8B/Firmware%20Upgrade/A1%20-%20Firmware%20Upgrade.mp4)
+
+ * [IDE Video](https://m5stack.oss-cn-shenzhen.aliyuncs.com/video/%E6%95%99%E7%A8%8B/UIFlow%20Desktop-IDE/UIFlow%20Desktop-IDE%20Tutorials.mp4)
+
+Achtung: Diese Infos sind teilweise für einen anderen Controller als den Atom Matrix und nur auf englisch.
 
 
-### Kurze Einführung
+### Einführung
 Alle Controller, die vom ZKM verschickt wurden, sind bereits mit dem Startprogramm ausgerüstet. Es kann aber vorkommen, das beim Programmieren etwas schief geht und wir dann mit M5Burner diese Ausgangskonfiguration wieder herstellen müssen. 
 
 Zum Start packen wir alle Komponenten aus und verbinden Kontroller, Sensoren und den I2C Hub über die mitgelieferten Kabel. Diese 4-farbigen Kabel sind zwar unterschiedlich lang, aber sonst gleich. Man muss also nicht aufpassen, welches Kabel in welcher Schachtel war.
@@ -107,7 +118,7 @@ etwas zu finden sein. Ggf muss man verschiedene Einstellungen testen, auf "Refre
 
 [[/images/tvoc/m5connected.png]]
 
-Wenn "Connected" angezeigt wird, sind Sie bereit, das erste Programm auf den Controller zu laden. Ein Beispielprogramm findet sich im Repository an [dieser Stelle](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f) (*rechts klicken zum Herunterladen*).
+Wenn "Connected" angezeigt wird, sind Sie bereit, das erste Programm auf den Controller zu laden. Ein Beispielprogramm findet sich im Repository an [dieser Stelle](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f) (*rechts klicken zum Herunterladen*). Es kann sein (vor allem mit einem MAC), dass das Beispiel beim Herunterladen eine andere Dateiendung bekommt und dadurch nicht mehr von UIFlow erkannt wird. Dann entweder wieder umbenennen in *example1.m5f* oder das ganze Repository als *ZIP* Datei [herunterladen](https://github.com/digital-codes/critical-workshops/archive/main.zip) und dann entpacken. Die Datei ist dann im Unterverzeichnis *tvoc*. 
 
 Laden Sie das Programm auf den Rechner und öffnen Sie es mit UIFlow über das Menü oben rechts: *Open*
 
@@ -116,12 +127,75 @@ Laden Sie das Programm auf den Rechner und öffnen Sie es mit UIFlow über das M
 Das Programm wird dann auf den Controller geladen, auch über das Menü oben recht mit *Download*. Danach sollte es auf dem Controller 
 ausgeführt werden wie [hier zu sehen](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
 
+Wenn das funktioniert, können Sie noch mit weiteren grundlegene Beispielen arbeiten, bevor Sie Ihre ganz eigenen Programme entwickeln:
+
+### Beispiele
+**Configuration des Systems**
+Beim Erstellen eines neuen Programms in UIFlow müssen nebem dem richtigen Controll (Atom Matrix) noch die beiden Sensoren konfiguriert werden. Dies erfolgt im linken Panel durch hinzufügen der entsprechenden **Units**, beim großen **+**-Zeichen.
+
+[[/images/tvoc/tvoc-add-unit.png]]
+
+Markieren Sie die Units *BPS* und *TVOC* in der Auswahl.
+
+[[/images/tvoc/tvoc-units.png]]
+
+Danach sind bei den *Features* im mittleren Panel unter *Units* die beiden Sensoren sichtbar.
+
+[[/images/tvoc/tvoc-features.png]]
+
+Für jeden der beiden Sensoren werden dann beim Anklicken verschiedene Funktionen zur Auswahl bereitgestellt. Beim *BPS* Sensor beispielsweise *getTemperature* und *getPressure*.
+
+[[/images/tvoc/tvoc-bps-functions.png]]
+
+Beim *TVOC* Sensor werden vergleichbare Funktionen angeboten. Die Ansteuerung für die LEDs finden Sie bei *Hardwares-RGB*.
+
+[[/images/tvoc/tvoc-bps-leds.png]]
+
+Die anderen Features, die in folgenden Beispielen verwendet werden, sind weiter unten in den Kategorien 
+ * Logic
+ * Math
+ * Loops
+ * Timer
+ * Variables
+
+Mit etwas Auspropieren finden Sie sich sicher zurecht.
+
+Beachten Sie bitte, dass alle Funktionen, die Sie zum Programm hinzufügen, einen zusammenhängenden Block bilden müssen, der unterhalb des gelben **SETUP** Symbold eingefügt wird (das gilt jedenfalls für die einfachen Beispiele hier zu Beginn).
+
+
+**Auslesen des Temparatur Sensors**
+Der Sensor soll nicht nur einmal ausgelesen werden, sondern dauerhaft. Dazu benötigen Sie eine *While*-Schleife aus dem *Loop*s. Fügen Sie als Bedingung das einfache *True* Symbol aus der Kategorie *Logic* ein.
+Innerhalb der Schleife lesen Sie den Sensor aus und zeigen je nach Temperatur unterschiedliche Farbmuster auf der LED Matrix an. Im Beispiel sind folgende Bereiche vorgesehen:
+ * <20°
+ * <22°
+ * <25°
+ * <27°
+ * Sonst
+
+Für die Abfrage verwenden Sie den Vergleichs-Operator **=** aus der Abteilung *Logic*. Den Operator ändern Sie auf kleiner *<*, davor fügen Sie eine Abfrage des Sensors ein *get "bps0" temperature* und danach den Temperaturwert aus der Abteilung *Math*.
+
+Die Abfragen können nicht mit mehreren einfachen *IF* untereinander geschrieben werden, sondern sie müssen *geschachtelt* werden:
+
+[[/images/tvoc/tvoc-loop-nested.png]]
+
+Da die grafische *Blockly* Programmierung in *Python* übersetzt wird, kann dies auch mit der einfacheren *elsi-if* Syntax geschrieben werden.
+
+[[/images/tvoc/tvoc-loop.png]]
+
+Der Block *Wait 1s* am Ende dient in diesem Fall nur zum Stromsparen, da Abfrage und Anzeige nicht mit höchster Geschwindigkeit durchgeführt werden müssen.
+
+Durch Verwendung einer Variablen lässt sich noch eine Optimierung erreichen. Die variable wird in der Abteilung *Variables* mit einem beliebigen Namen definiert, z.B. *temperature* und kann anschliessend auch hier abgerufen werden. Dann wird zu Beginn der Schleife der Sensor ausgelesen und der Wert in der Variablen gespeichert. Danach wird in den Vergleichsoperationen die Variable benutzt, aber keine Sensorabfrage mehr durchgeführt. Diese Methode verringert die Anzahl der Zugriffe auf den Sensor innerhalb eines Schleifendruchgangs. Zugriffe auf Variablen sind schneller und energieeffizienter.
+
+[[/images/tvoc/tvoc-loop-variable.png]]
+
+Laden Sie jetzt das Programm *tvoc-loop* aus dem Code-Repository auf Ihren Controller. Nach dem Start wird üblicherweise die blaue oder grüne Anzeige aktiv sein. Wenn Sie den BPS Sensor erwärmen, z.B. mit der Hand oder Atemluft, sollte sich die Temperaturanzeige verändern. Beachten Sie bitte, dass der Sensor erwärmt wird, nicht der Controller.
+
+
+
 Alles weitere machen wir im Workshop.
 
-Examples:
-loop + sleep: example1
-Sensor loop, nested + elsif
-Sensor loop with variable
+Notes:
+
 Sensor network, needs wifi settings and token
 
 uiflow: (re)start AFTER driver installation
