@@ -146,13 +146,13 @@ Danach sind bei den *Features* im mittleren Panel unter *Units* die beiden Senso
 
 [[/images/tvoc/tvoc-features.png]]
 
-Für jeden der beiden Sensoren werden dann beim Anklicken verschiedene Funktionen zur Auswahl bereitgestellt. Beim *BPS* Sensor beispielsweise *getTemperature* und *getPressure*.
+Für jeden der beiden Sensoren werden dann beim Anklicken verschiedene Funktionen zur Auswahl bereitgestellt. Beim *BPS* Sensor sind das beispielsweise *getTemperature* und *getPressure*.
 
 [[/images/tvoc/tvoc-bps-functions.png]]
 
 Beim *TVOC* Sensor werden vergleichbare Funktionen angeboten. Die Ansteuerung für die LEDs finden Sie bei *Hardwares-RGB*.
 
-[[/images/tvoc/tvoc-bps-leds.png]]
+[[/images/tvoc/tvoc-leds.png]]
 
 Die anderen Features, die in folgenden Beispielen verwendet werden, sind weiter unten in den Kategorien 
 
