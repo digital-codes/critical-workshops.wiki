@@ -1,5 +1,9 @@
 ## Willkommen beim "critical-workshops" Wiki
 
+**English version: [this](Welcome) way**
+
+*Bitte beachten Sie: es gibt noch einige automatisch übesetzte Abschnitte. Wenn Sie bei der Verbesserung helfen wollen, freuen wir uns über Ihren PR!*
+
 Wir planen eine Reihe von Workshops zu verschiedenen Themen im Zusammenhang mit der [Ausstellung **Critical-Zones**](https://critical-zones.zkm.de/).
 
 ### Umgebungssensoren
@@ -13,7 +17,7 @@ Sie können die Messreihe später selbst erweitern.
 
 Der CO2-Wert wird nicht vom *tvoc* direkt gemessen, sondern aus den anderen Werten abgeleitet, die er erfasst. Daher wird er auch als [*eCO2*](https://en.wikipedia.org/wiki/Carbon_dioxide_sensor#Estimated_CO2_sensor) bezeichnet. Echte CO2-Messsensoren sind aufgrund des komplizierteren internen Aufbaus (Laserdioden usw.), der für das [*NDIR*](https://de.wikipedia.org/wiki/Nichtdispersiver_Infrarotsensor)-Verfahren erforderlich ist, viel teurer.
 
-Die Workshop-Reihe wird voraussichtlich am 12. März 2021 beginnen. Bitte überprüfen Sie das genaue Datum und die Registrierung im ZKM-Kalender.
+Die Workshop-Reihe hat am 12. März 2021 begonnen. Bitte überprüfen Sie das genaue Datum und die Registrierung im ZKM-Kalender.
 
-Derzeit sind wir dabei, alle Anleitungen und weitere Infos [hier](tvocDe) bereit zu stellen. Das ist noch nicht fertig, also schau wieder vorbei!
+Anleitungen und weitere Infos finden Sie [hier](tvocDe)
 

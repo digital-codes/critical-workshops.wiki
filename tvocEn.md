@@ -91,7 +91,7 @@ Arduino-IDE is a completely different kind of tool. While the atom is not an Ard
 
  * [IDE Video](https://m5stack.oss-cn-shenzhen.aliyuncs.com/video/%E6%95%99%E7%A8%8B/UIFlow%20Desktop-IDE/UIFlow%20Desktop-IDE%20Tutorials.mp4)
 
-Attention: This information is partly for a different controller than the Atom Matrix and only in English. 
+Attention: This information is partly for a different controller than the Atom Matrix. 
 
 
 ### Introduction

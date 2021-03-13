@@ -2,6 +2,8 @@
 
 **Zur deutschen Version geht es [hier](Willkommen) lang**
 
+*Please note: we still have some automatically translated paragraphs hanging around. If you can help to improve: submit a PR!*
+
 We're planning to prepare a number of workshops on different topics, related to the **Critical-Zones** [exhibition.](https://critical-zones.zkm.de/)
 
 ### Environmental sensors 
@@ -19,7 +21,6 @@ The CO2 value is not actually measured by the *tvoc* but derived from the other 
 True CO2 measuring sensors are much more expensive due to the more complication internal setup (laser diodes etc) required for the [*NDIR*](https://en.wikipedia.org/wiki/Nondispersive_infrared_sensor) procedure.
 
 
-The workshop series will probably start on March 12, 2021, but please check the ZKM calendar for exact date and registration.
+The workshop series started on March 12, 2021, but please check the ZKM calendar for exact date and registration.
 
-At present we're in the process to put all instructions and other details into this Wiki at [this page](tvocEn). It's not complete yet, so stay tuned.
-
+Instructions and other details are available in this Wiki at [this page](tvocEn).

@@ -1,4 +1,4 @@
-**Achtung: hier steckt noch sehr viel "Google Translate" drin!!!
+*English version [here](tvocEn)*
 
 ## Aufbau
 Das Sensor-Setup erfordert 4 Komponenten plus Kabel.
