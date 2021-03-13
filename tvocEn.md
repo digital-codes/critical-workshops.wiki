@@ -247,23 +247,23 @@ pulled and stuck again.
 ### Basic examples
 **System configuration**
 
-When creating a new program in UIFlow, in addition to the correct controller*Atom Matrix*, the two sensors must also be configured. This is done in the left panel by adding the appropriate**Units**, with the large**+**sign.
+When creating a new program in UIFlow, in addition to the correct controller*Atom Matrix*, the two sensors must also be configured. This is done in the left panel by adding the appropriate **Units**, with the large **+**sign.
 
 [[/images/tvoc/tvoc-add-unit.png]]
 
-Mark the units*BPS*and*TVOC*in the selection.
+Mark the units *BPS* and *TVOC* in the selection.
 
 [[/images/tvoc/tvoc-units.png]]
 
-Then the two sensors are visible in the*Features*in the middle panel under*Units*.
+Then the two sensors are visible in the *Features* in the middle panel under *Units*.
 
 [[/images/tvoc/tvoc-features.png]]
 
-For each of the two sensors, different functions are then made available for selection when clicked. For the*BPS*sensor, for example, these are*getTemperature*and*getPressure*.
+For each of the two sensors, different functions are then made available for selection when clicked. For the *BPS* sensor, for example, these are *getTemperature* and *getPressure*.
 
 [[/images/tvoc/tvoc-bps-functions.png]]
 
-The*TVOC*sensor offers comparable functions. The control for the LEDs can be found at*Hardwares*/*RGB*.
+The *TVOC* sensor offers comparable functions. The control for the LEDs can be found at *Hardwares*/*RGB*.
 
 [[/images/tvoc/tvoc-leds.png]]
 
@@ -277,12 +277,12 @@ The other features used in the examples below are below in the categories
 
 With a little trial and error, you will surely find your way around.
 
-Please note that all functions that you add to the program must form a coherent block, which is inserted below the yellow**SETUP**symbol (at least that applies to the simple examples here at the beginning).
+Please note that all functions that you add to the program must form a coherent block, which is inserted below the yellow **SETUP** symbol (at least that applies to the simple examples here at the beginning).
 
 
 **Reading out the temperature sensor**
 
-The sensor should not be read out just once, but permanently. To do this, you need a*while*loop from the*Loops*. Insert the simple*True*symbol from the*Logic*category as a condition.
+The sensor should not be read out just once, but permanently. To do this, you need a *while* loop from the *Loops*. Insert the simple *True* symbol from the *Logic* category as a condition.
 Read out the sensor within the loop and display different color patterns on the LED matrix depending on the temperature. The following areas are provided in the example:
   * <20 °
   * <22 °
@@ -290,29 +290,29 @@ Read out the sensor within the loop and display different color patterns on the 
   * <27 °
   * Otherwise
 
-Use the comparison operator**=**from the*Logic*department for the query. Change the operator to less than*<*, before that insert a query from the sensor*get "bps0" temperature*and then the temperature value from the*Math*department.
+Use the comparison operator **=** from the *Logic* set for the query. Change the operator to less than *<*, before that insert a query from the sensor *get "bps0" temperature* and then the temperature value from the *Math* set.
 
-The queries cannot be written with several simple*IF*s one below the other, but they have to be*nested*:
+The queries cannot be written with several simple *IF* s one below the other, but they have to be *nested*:
 
 [[/images/tvoc/tvoc-loop-nested.png]]
 
-Since the graphical*Blockly*programming is translated into*Python*, this can also be written with the simpler*else-if*syntax. You can generate the*else-if*using the top*if*(with the gear symbol) in the*Logic*department. With the number wheel, further*else-if*and the final*else*branch can be set under the first*if*.
+Since the graphical *Blockly* programming is translated into *Python*, this can also be written with the simpler *else-if* syntax. You can generate the *else-if* using the top *if* (with the gear symbol) in the *Logic* set. With the number wheel, further *else-if* and the final *else* branch can be set under the first *if*.
 
 [[/images/tvoc/tvoc-loop.png]]
 
-In this case, the*Wait 1s*block at the end is only used to save power, since query and display do not have to be carried out at the highest speed.
+In this case, the *Wait 1s* block at the end is only used to save power, since query and display do not have to be carried out at the highest speed.
 
-Optimization can still be achieved by using a variable. The variable is defined in the*Variables*department with any name, e.g.*temperature*and can then also be called up here. Then the sensor is read out at the beginning of the loop and the value is saved in the variable. The variable is then used in the comparison operations, but no more sensor interrogations are carried out. This method reduces the number of times the sensor is accessed within one loop pass. Access to variables is faster and more energy efficient.
+Optimization can still be achieved by using a variable. The variable is defined in the *Variables* set with any name, e.g. *temperature* and can then also be called up here. Then the sensor is read out at the beginning of the loop and the value is saved in the variable. The variable is then used in the comparison operations, but no more sensor interrogations are carried out. This method reduces the number of times the sensor is accessed within one loop pass. Access to variables is faster and more energy efficient.
 
 [[/images/tvoc/tvoc-loop-variable.png]]
 
-Now load the program*tvoc-loop*from the code repository onto your controller. After the start, the blue or green display will usually be active. If you heat the BPS sensor, e.g. with your hand or breathing air, the temperature display should change. Please note that the sensor is heated, not the controller.
+Now load the program *tvoc-loop* from the code repository onto your controller. After the start, the blue or green display will usually be active. If you heat the BPS sensor, e.g. with your hand or breathing air, the temperature display should change. Please note that the sensor is heated, not the controller.
 
 **Reading out the TVOC sensor**
 
-The*TVOC*sensor offers not only 2, but 8 values. At the moment only the*eCO2*value is of interest. The other values ​​can be derived from the [data sheet](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/9_Gas_Sensors/Datasheets/Sensirion_Gas_Sensors_Datasheet_SGP30.pdf) of the sensor from the manufacturer Sensirion. Unfortunately, the description of M5Stack does not contain all information.
+The *TVOC* sensor offers not only 2, but 8 values. At the moment only the *eCO2* value is of interest. The other values ​​can be derived from the [data sheet](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/9_Gas_Sensors/Datasheets/Sensirion_Gas_Sensors_Datasheet_SGP30.pdf) of the sensor from the manufacturer Sensirion. Unfortunately, the description of M5Stack does not contain all information.
 
-It is used in the same way as the temperature sensor. The*eCO2*value calculated by the sensor corresponds approximately to the CO2 content in the room air and is specified in*ppm*(parts per million). The indoor climate can be deduced from the CO2 share. The CO2 content is usually around 400ppm. Less than 300ppm indicate a defect in the sensor or incorrect programming. The "green area" is between 400 and 800-1000ppm. Beyond that, how quickly it gets "bad" is somewhat difficult to define. We refer, for example, to the report by the [Federal Environment Agency](https://www.umweltbundesamt.de/sites/default/files/medien/pdfs/kohlendioxid_2008.pdf). Quote:
+It is used in the same way as the temperature sensor. The*eCO2*value calculated by the sensor corresponds approximately to the CO2 content in the room air and is specified in *ppm* (parts per million). The indoor climate can be deduced from the CO2 share. The CO2 content is usually around 400ppm. Less than 300ppm indicate a defect in the sensor or incorrect programming. The "green area" is between 400 and 800-1000ppm. Beyond that, how quickly it gets "bad" is somewhat difficult to define. We refer, for example, to the report by the [Federal Environment Agency](https://www.umweltbundesamt.de/sites/default/files/medien/pdfs/kohlendioxid_2008.pdf). Quote:
 
 > In Finland the maximum permissible CO2 concentration in the indoor air under normal weather conditions is 1200 ppm. The Norwegian and Swedish guidelines provide for a maximum CO2 concentration of 1000 ppm for living rooms, schools and offices.
 
@@ -332,7 +332,7 @@ You are now able to read the basic values*CO2*and*temperature*from the two senso
 ### Advanced example
 **You need the access data of your WLAN and a token from the workshop**
 
-The*Atom Matrix*controller not only has an LED display, but can also be via your WLAN
+The *Atom Matrix* controller not only has an LED display, but can also be via your WLAN
 Establish an Internet connection via which you can send the sensor data to a server.
 
 We have set up a public [*Dashboard*](https://viz.ok-lab-karlsruhe.de/d/iTuIj08Mk/workshop?orgId=1) for this purpose.
@@ -340,16 +340,16 @@ If you received a token and a number in the workshop, you will see your sensor d
 
 [[/images/tvoc/tvoc-dashboard.png]]
 
-The program reads the two values ​​in a loop and transfers them to the OK Lab server with an*HTTP POST request*.
+The program reads the two values ​​in a loop and transfers them to the OK Lab server with an *HTTP POST request*.
 
 [[/images/tvoc/tvoc-net.png]]
 
 All you have to do is enter your WLAN access data and the token. If there are any errors, you can use the color coding
 find out where the problem is. If everything goes well, the display should pedal between blue-green (start of transmission) and green (transmission completed). The waiting time is preset to 15 minutes. You should not permanently decrease this value.
 
-The code*tvoc-net*can be found in the code repository.
+The code *tvoc-net* can be found in the code repository.
 
-You can also transfer the remaining sensor data to the dashboard. Please use the following*keys*
+You can also transfer the remaining sensor data to the dashboard. Please use the following *keys*
 
   * pres (air pressure from the BPS)
   * h2 (h2 and remaining values ​​from TVOC)
@@ -359,7 +359,7 @@ You can also transfer the remaining sensor data to the dashboard. Please use the
   * baseco2
   * basetvoc
 
-You can create a new*key*using the**+**at the bottom of the*create map*block.
+You can create a new *key* using the **+** at the bottom of the *create map* block.
 
 [[/images/tvoc/tvoc-add-key.png]]
 
