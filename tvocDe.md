@@ -213,6 +213,12 @@ Die Benutzung erfolgt analog zum Temperatursensor. Der vom Sensor berechnete *eC
 
 > In Finnland  beträgt  die  maximal  zulässige  CO2-Konzentration in der Innenraumluft bei üblichen Wetterbedingungen 1200 ppm. Die norwegischen  und  schwedischen  Richtlinien  sehen  für  Wohnräume,  Schulen  und   Büroräume eine maximale CO2-Konzen-tration von 1000 ppm vor.
 
+Als grobe Richtwerte eignen sich die Bereiche:
+
+ * Bis 1000ppm: unbedenklich
+ * 1000 - 2000ppm: Lüften notwendig
+ * Über 2000ppm: Raum verlassen
+
 Der TVOC Sensor reagiert recht empfinglich auf Anblasen, die Werte gehen dabei teils weit über 5000ppm hinaus.
 
 **Zusammenfassung**
