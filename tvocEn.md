@@ -63,7 +63,8 @@ From left to right, counterclockwise:
 
 In case you've never written a program before: don't be afraid! On our *easy track* it'll be easier than you might think.
 
-In case you're already familiar with Arduino or similar stuff: yes, there is a fast track as well. Skip over to the [quick intro](#quick-intro) after checking the [downloads section](#software-downloads).
+If you are already familiar with Arduino or similar things: Yes, there is also a fast lane: In the UIFlow IDE there is the possibility to toggle the*Python code*. Take a look at this with the sample code from [Introduction](#Introduction). You can then program directly in Python after completing the [Downloads](#Software downloads) section.
+
 
 
 ### Software Downloads
@@ -77,85 +78,6 @@ We have more detailed instructions for Linux: [[Install M5 Stack on Linux]].
 The UIFlow-Desktop-IDE is the equivalent to the M5Stack server, so you can run the development environment directly on your computer. Please note: we couldn't test this approach yet. So if you get stuck we might not be able to help immediately.
 
 Arduino-IDE is a completely different kind of tool. While the atom is not an Arduino with respect to physical layout it is software compatible to a large extent. The M5Stack Library gives your Arduino-IDE access to all the features of the atom and the sensors. No *blockly* neither *python* though - but we didn't talk about that anyway yet.
-
-### Standard Intro
-
-
-Follow these steps to *burn* an image/firmware onto the device:
-
-1. connect the ATOM device via USB3-cable to your computer
-2. start m5burner and select the correct COM interface
-3. select the correct device on the left (ATOM with 5x5 LEDs)
-4. select the latest firmware of `UIFlow_Matrix` from the drop down list, at the time of writing version 1.7.2
-    * download
-    * burn, you shhould get
-
-        ```
-        =================
-         Burn Successfully 
-        =================
-        ```
-5. open the serial output of the device in the m5burner via *COM Monitor*
-6. restart the device (button at the "left" side, if cable at bottom), look at the end of the boot messages and take a note of your APIKEY, copy&paste it into a document for your reference and later use
-
-        APIKEY: YOURAPIKEY
-7. The device creates a WiFi access point and you need to connect to it via your WiFi. The WiFi is named 'M5-YOURAPIKEY`
-    * Android devices don't like WiFi without internet access and might switch your WiFi connection back to another, known-to-work WiFi: deactivate the option 'Smart network switch' under 'Connections -> WiFi -> Advanced'
-8. Start your browser (you know and use [firefox](https://www.mozilla.org/en-US/firefox/new/) already, right? But for now use the one you have) and connect to IP/URL: [192.168.4.1](http://192.168.4.1/), there select your wifi and configure the password of the wifi
-    * If you get the warning `×_× WiFi connection failed Click here return configure page.`, then try again (password wrong?)
-    * success indicated by `^_^ WiFi connection success Reset device now ..`
-        * reset the ATOM with the button at the side and your ATOM should now connect to your network, indicated at startup by a red glow (*Wifi connecting*), followed by a blue one (*Wifi connection success*). After that the default program shows a green glow.
-9. Go to the web page [flow.m5stack.com](https://flow.m5stack.com/) 
-    * configure YOURAPIKEY in the application - burger menu top right - settings
-
-
-### FastTrack Intro
-... not yet written ...
-
-### Example Program
-This very simple example program can be used to very your setup and also to give you 
-a first impression of programming, using a visual tool.
-
-The *atom* processor (or microcontroller) we are using has a small number of peripherals.
-Peripherals are features which enable some kind of information exchange between the
-user and the device. The standard terminology is *input and output interfaces*. In this case
-we have 25 color LEDs arranged in a 5 by 5 matrix on the top side of the processor. 
-At the same time the LED matrix as a whole can be used as a press-button, thus indicating an action 
-from the user to the machine.
-
-The example will display a green diagonal bar on the LED matrix, which is 
-replaced by an orange diagonal bar in the opposite direction after one second. Then, after another
-second, we go back to the initial green bar and so on.
-
-The behaviour is shown in this little 
-[video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
-
-The corresponding program is shown here:
-
-[[/images/tvoc/example1.png]]
-
-Later on, when we discuss the programming environment, you can download the 
-[actual code](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f)  
-and import it into the M5flow environment
-
-
---------- translated ----------
-
-If you are already familiar with Arduino or similar things: Yes, there is also a fast lane: In the UIFlow IDE there is the possibility to toggle the*Python code*. Take a look at this with the sample code from [Introduction](# Introduction). You can then program directly in Python after completing the [Downloads](# software downloads) section.
-
-### Software downloads
-The [download page](https://m5stack.com/pages/download) from M5Stack offers several programs for all major platforms (Windows, MacOS and Linux):
-
-[[/images/tvoc/m5downs.png]]
-
-We need M5Burner. Please download and install the version for your operating system. You may also need the CP2104 driver (probably not on Linux). This is all you need to know if you are following the*easy way*.
-
-The UIFlow desktop IDE corresponds to the M5Stack server, so you can run the development environment directly on your computer. We will prefer to use this method, as we then do not necessarily need a WiFi connection for the controller.
-
-**Attention MAC users**: Please use the*beta*version of UIFlow. You may have to do the installation in the system settings
-Allow unsigned programs.
-
-Arduino IDE is a completely different type of tool. While the Atom is not an Arduino in terms of physical layout, it is largely software compatible. The M5Stack library gives your Arduino IDE access to all functions of the atom and sensors. No*Blockly*and no*Python*- but we haven't talked about that yet.
 
 **Further information and instructions can be found at M5Stack**
 
