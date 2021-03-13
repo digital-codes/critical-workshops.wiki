@@ -51,6 +51,9 @@ Wir benötigen M5Burner. Bitte laden Sie die Version für Ihr Betriebssystem her
 
 Die UIFlow-Desktop-IDE entspricht dem M5Stack-Server, sodass Sie die Entwicklungsumgebung direkt auf Ihrem Computer ausführen können. Diese Methode werden wir bevorzugt verwenden, da wir dann nicht unbedingt eine WiFi Verbindung für den Controller benötigen.
 
+**Achtung MAC User**: Benutzen Sie bitte die *beta*-Version von UIFlow. Ggf. müssen Sie in den Systemeinstellungen die Installation
+nicht-signierter Programme gestatten. 
+
 Arduino-IDE ist eine völlig andere Art von Werkzeug. Während das Atom in Bezug auf das physikalische Layout kein Arduino ist, ist es weitgehend softwarekompatibel. Die M5Stack-Bibliothek ermöglicht Ihrer Arduino-IDE den Zugriff auf alle Funktionen des Atoms und der Sensoren. Kein *Blockly* und kein *Python* - aber darüber haben wir noch nicht gesprochen.
 
 **Weitere Infos und Anleitungen finden Sie bei M5Stack**
@@ -130,6 +133,13 @@ Das Programm wird dann auf den Controller geladen, auch über das Menü oben rec
 ausgeführt werden wie [hier zu sehen](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
 
 Wenn das funktioniert, können Sie noch mit weiteren grundlegene Beispielen arbeiten, bevor Sie Ihre ganz eigenen Programme entwickeln:
+
+
+**Achtung**: Wenn Sie mit M5Burner die Konfiguration auf den Controller schreiben, wird dabei auch eine WLAN Konfiguration erzeugt.
+Wenn Sie hier nichts oder nicht die richtige Konfiguration eingeben, wird der Controller möglicherweise nach dem Start sehr lange versuchen,
+eine Verbindung mit ungültigen Daten aufzubauen. Dabei erfolgt keine LED ANzeige - die Anzeige am Controller bleibt schwarz.
+Die oben beschriebene Methode zur Auswahl des USB-Modus sollte trotzdem funktionieren, spätestens nachdem Sie das USB Kabel gezogen und wieder gesteckt haben.
+
 
 ### Grundlegende Beispiele
 **Configuration des Systems**
@@ -247,13 +257,6 @@ Einen neuen *key* legen Sie über das **+** unten im Block *create map* an.
 
 **Achtung**: Wenn die WLAN-Zugangsdaten nicht korrekt sind, wird der Verbindungsaufbau sehr oft wiederholt. In dieser Zeit findet keine LED Anzeige statt. Falls Sie nach der Programmierung gar keine Anzeige sehen, ist vermutlich das WLAN nicht richtig konfiguriert. 
 
-Alles weitere machen wir im Workshop.
 
-Notes:
-
-Sensor network, needs wifi settings and token
-
-mac: installation rights (settings)
-black after download: reset/reconnect usb + bootSelect action => blue
-  * probably due to invalid network config
+### Alles weitere machen wir im Workshop.
 
