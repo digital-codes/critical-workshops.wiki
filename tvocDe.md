@@ -119,9 +119,10 @@ Aber was ist die *"COM" Schnittstelle*?
 Je nach Rechner und Betriebssystem wird die USB Verbindung zum Controller entweder sofort gefunden, oder nicht. Dann muß noch ein zusätzliches Programm installiert werden, der CP2104 Treiber, wie oben angegeben. Wenn das erledigt ist, sollte im AUswahlfeld bei "COM" 
 etwas zu finden sein. Ggf muss man verschiedene Einstellungen testen, auf "Refresh" clicken und schauen, ob "Connected" angezeigt wird (beides links unten im UIFlow Fenster).
 
-Bitte starten Sie die UIFlow IDE neu, nachdem Sie den Treiber für die COM Schnittstelle installiert und den Controller per USB angeschlossen haben. Evtl ist auch ein Neustart Ihres Computers nötig.
 
 [[/images/tvoc/m5connected.png]]
+
+Bitte starten Sie die UIFlow IDE neu, nachdem Sie den Treiber für die COM Schnittstelle installiert und den Controller per USB angeschlossen haben. Evtl ist auch ein Neustart Ihres Computers nötig.
 
 Wenn "Connected" angezeigt wird, sind Sie bereit, das erste Programm auf den Controller zu laden. Ein Beispielprogramm findet sich im Repository an [dieser Stelle](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f) (*rechts klicken zum Herunterladen*). Es kann sein (vor allem mit einem MAC), dass das Beispiel beim Herunterladen eine andere Dateiendung bekommt und dadurch nicht mehr von UIFlow erkannt wird. Dann entweder wieder umbenennen in *example1.m5f* oder das ganze Repository als *ZIP* Datei [herunterladen](https://github.com/digital-codes/critical-workshops/archive/main.zip) und dann entpacken. Die Datei ist dann im Unterverzeichnis *tvoc*. 
 

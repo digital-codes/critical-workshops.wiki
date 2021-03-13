@@ -131,28 +131,29 @@ Selection mode, which is indicated by changing the color green - blue - yellow /
 [Select-Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/selectUsbStart.m4v)
 
 The point in time at which you release the LED button determines the further operating mode. To work with UIFlow in USB mode you have to
-we let go at**blue**. The LED field then also remains blue. If not, it was too fast or too slow - please try again.
+we let go at **blue**. The LED field then also remains blue. If not, it was too fast or too slow - please try again.
 
 When the LEDs light up blue, you can start the UIFlow IDE. Select the correct "COM" interface and the controller on the left
 second row, that's the atom matrix.
 
 [[/images/tvoc/m5flow1.png]]
 
-But what is the*"COM" interface*?
-Depending on the computer and operating system, the USB connection to the controller is either found immediately or not. Then an additional program has to be installed, the CP2104 driver, as indicated above. When this is done, should be in the AUselection field for "COM"
+But what is the *"COM" interface*?
+Depending on the computer and operating system, the USB connection to the controller is either found immediately or not. Then an additional program has to be installed, the CP2104 driver, as indicated above. When this is done, should be in the selection field for "COM"
 something to be found. You may have to test various settings, click on "Refresh" and see whether "Connected" is displayed (both at the bottom left in the UIFlow window).
-
-Please restart the UIFlow IDE after you have installed the driver for the COM interface and connected the controller via USB. It may also be necessary to restart your computer.
 
 [[/images/tvoc/m5connected.png]]
 
-When "Connected" is displayed, you are ready to load the first program onto the controller. An example program can be found in the repository at [this point](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f) (*right click to download*). It is possible (especially with a MAC) that the example gets a different file extension when it is downloaded and is therefore no longer recognized by UIFlow. Then either rename it again to*example1.m5f*or [download] the whole repository as a*ZIP*file (https://github.com/digital-codes/critical-workshops/archive/main.zip) and then unzip. The file is then in the subdirectory*tvoc*.
+Please restart the UIFlow IDE after you have installed the driver for the COM interface and connected the controller via USB. It may also be necessary to restart your computer.
+
+
+When "Connected" is displayed, you are ready to load the first program onto the controller. An example program can be found in the repository at [this point](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f) (*right click to download*). It is possible (especially with a MAC) that the example gets a different file extension when it is downloaded and is therefore no longer recognized by UIFlow. Then either rename it again to *example1.m5f* or [download] the whole repository as a *ZIP* file (https://github.com/digital-codes/critical-workshops/archive/main.zip) and then unzip. The file is then in the subdirectory *tvoc*.
 
 Load the program onto the computer and open it with UIFlow via the menu at the top right:*Open*
 
 [[/images/tvoc/example1.png]]
 
-The program is then loaded onto the controller, also via the menu at the top right with*Download*. After that it should be on the controller
+The program is then loaded onto the controller, also via the menu at the top right with *Download*. After that it should be on the controller
 executed as [seen here](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
 
 If that works, there are a few more basic examples you can use before developing your own programs:
@@ -169,7 +170,7 @@ pulled and stuck again.
 ### Basic examples
 **System configuration**
 
-When creating a new program in UIFlow, in addition to the correct controller*Atom Matrix*, the two sensors must also be configured. This is done in the left panel by adding the appropriate **Units**, with the large **+**sign.
+When creating a new program in UIFlow, in addition to the correct controller *Atom Matrix*, the two sensors must also be configured. This is done in the left panel by adding the appropriate **Units**, with the large **+**sign.
 
 [[/images/tvoc/tvoc-add-unit.png]]
 
