@@ -139,3 +139,233 @@ Later on, when we discuss the programming environment, you can download the
 and import it into the M5flow environment
 
 
+--------- translated ----------
+
+If you are already familiar with Arduino or similar things: Yes, there is also a fast lane: In the UIFlow IDE there is the possibility to toggle the * Python code *. Take a look at this with the sample code from [Introduction](# Introduction). You can then program directly in Python after completing the [Downloads](# software downloads) section.
+
+### Software downloads
+The [download page](https://m5stack.com/pages/download) from M5Stack offers several programs for all major platforms (Windows, MacOS and Linux):
+
+[[/images/tvoc/m5downs.png]]
+
+We need M5Burner. Please download and install the version for your operating system. You may also need the CP2104 driver (probably not on Linux). This is all you need to know if you are following the * easy way *.
+
+The UIFlow desktop IDE corresponds to the M5Stack server, so you can run the development environment directly on your computer. We will prefer to use this method, as we then do not necessarily need a WiFi connection for the controller.
+
+** Attention MAC users **: Please use the * beta * version of UIFlow. You may have to do the installation in the system settings
+Allow unsigned programs.
+
+Arduino IDE is a completely different type of tool. While the Atom is not an Arduino in terms of physical layout, it is largely software compatible. The M5Stack library gives your Arduino IDE access to all functions of the atom and sensors. No * Blockly * and no * Python * - but we haven't talked about that yet.
+
+** Further information and instructions can be found at M5Stack **
+
+ * [Quick Start](https://docs.m5stack.com/#/en/quick_start/atom/atom_quick_start_uiflow)
+
+ * [RGB](https://docs.m5stack.com/#/en/uiflow/hardware?id=rgb)
+
+ * [PDF with extensive description](https://flow.m5stack.com/download/M5GO_User_Manual_en.pdf)
+
+ * [Firmware Update Video](https://m5stack.oss-cn-shenzhen.aliyuncs.com/video/%E6%95%99%E7%A8%8B/Firmware%20Upgrade/A1%20-%20Firmware%20Upgrade .mp4)
+
+ * [IDE Video](https://m5stack.oss-cn-shenzhen.aliyuncs.com/video/%E6%95%99%E7%A8%8B/UIFlow%20Desktop-IDE/UIFlow%20Desktop-IDE%20Tutorials .mp4)
+
+Attention: This information is partly for a different controller than the Atom Matrix and only in English. 
+
+
+### Introduction
+All controllers sent by the ZKM are already equipped with the start program. However, it can happen that something goes wrong during programming and we then have to restore this initial configuration with M5Burner.
+
+To start, we unpack all the components and connect the controller, sensors and the I2C hub using the cables supplied. These 4-colored cables are of different lengths, but otherwise the same. So you don't have to be careful which cable was in which box.
+
+The black USB cable is connected to the computer and then plugged into the controller next to the I2C cable. After that, all LEDs should be on
+Controller light up red.
+
+[[/images/tvoc/appBoot.jpg]]
+
+There is a notched switch on the side of the controller. When pressed, the controller will restart. This is the reset button.
+
+[[/images/tvoc/resetSwitch.jpg]]
+
+The entire area with the LEDs is also a push button. You feel and hear the click when you press it.
+
+[Click-Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/click.m4v)
+
+The controller can start in 3 operating modes
+
+  * Network Mode - for connecting to UIFlow on the Internet
+  * USB Mode - to connect to UIFlow via USB
+  * Application mode - Starts the last programmed application
+
+If we switch on the controller normally - i.e. plug in the USB cable, they start in application mode.
+Without special programming of the LEDs, all LEDs are switched to red, see above.
+
+If you press the LED button (and keep it pressed) and briefly press the reset button, the controller switches to one
+Selection mode, which is indicated by changing the color green - blue - yellow / purple.
+
+<video width = "320" height = "240" controls>
+  <source src = "https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/selectUsbStart.m4v" type = "video / mp4">
+</video>
+
+[Select-Video](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/selectUsbStart.m4v)
+
+The point in time at which you release the LED button determines the further operating mode. To work with UIFlow in USB mode you have to
+we let go at ** blue **. The LED field then also remains blue. If not, it was too fast or too slow - please try again.
+
+When the LEDs light up blue, you can start the UIFlow IDE. Select the correct "COM" interface and the controller on the left
+second row, that's the atom matrix.
+
+[[/images/tvoc/m5flow1.png]]
+
+But what is the * "COM" interface *?
+Depending on the computer and operating system, the USB connection to the controller is either found immediately or not. Then an additional program has to be installed, the CP2104 driver, as indicated above. When this is done, should be in the AUselection field for "COM"
+something to be found. You may have to test various settings, click on "Refresh" and see whether "Connected" is displayed (both at the bottom left in the UIFlow window).
+
+Please restart the UIFlow IDE after you have installed the driver for the COM interface and connected the controller via USB. It may also be necessary to restart your computer.
+
+[[/images/tvoc/m5connected.png]]
+
+When "Connected" is displayed, you are ready to load the first program onto the controller. An example program can be found in the repository at [this point](https://github.com/digital-codes/critical-workshops/blob/main/tvoc/example1.m5f) (* right click to download *). It is possible (especially with a MAC) that the example gets a different file extension when it is downloaded and is therefore no longer recognized by UIFlow. Then either rename it again to * example1.m5f * or [download] the whole repository as a * ZIP * file (https://github.com/digital-codes/critical-workshops/archive/main.zip) and then unzip. The file is then in the subdirectory * tvoc *.
+
+Load the program onto the computer and open it with UIFlow via the menu at the top right: * Open *
+
+[[/images/tvoc/example1.png]]
+
+The program is then loaded onto the controller, also via the menu at the top right with * Download *. After that it should be on the controller
+executed as [seen here](https://raw.githubusercontent.com/wiki/digital-codes/critical-workshops/images/tvoc/example1.m4v)
+
+If that works, there are a few more basic examples you can use before developing your own programs:
+
+
+** Attention **: If you write the configuration to the controller with M5Burner, a WLAN configuration is also generated.
+If you do not enter anything or the correct configuration here, the controller may try for a very long time after starting,
+to establish a connection with invalid data. There is no LED display - the display on the controller remains black.
+The method described above for selecting the USB mode should still work, at the latest after you have connected the USB cable 
+pulled and stuck again. 
+
+
+
+### Basic examples
+** System configuration **
+
+When creating a new program in UIFlow, in addition to the correct controller * Atom Matrix *, the two sensors must also be configured. This is done in the left panel by adding the appropriate ** Units **, with the large ** + ** sign.
+
+[[/images/tvoc/tvoc-add-unit.png]]
+
+Mark the units * BPS * and * TVOC * in the selection.
+
+[[/images/tvoc/tvoc-units.png]]
+
+Then the two sensors are visible in the * Features * in the middle panel under * Units *.
+
+[[/images/tvoc/tvoc-features.png]]
+
+For each of the two sensors, different functions are then made available for selection when clicked. For the * BPS * sensor, for example, these are * getTemperature * and * getPressure *.
+
+[[/images/tvoc/tvoc-bps-functions.png]]
+
+The * TVOC * sensor offers comparable functions. The control for the LEDs can be found at * Hardwares * / * RGB *.
+
+[[/images/tvoc/tvoc-leds.png]]
+
+The other features used in the examples below are below in the categories
+
+ * Logic
+ * Math
+ * Loops
+ * Timer
+ * Variables
+
+With a little trial and error, you will surely find your way around.
+
+Please note that all functions that you add to the program must form a coherent block, which is inserted below the yellow ** SETUP ** symbol (at least that applies to the simple examples here at the beginning).
+
+
+** Reading out the temperature sensor **
+
+The sensor should not be read out just once, but permanently. To do this, you need a * while * loop from the * Loops *. Insert the simple * True * symbol from the * Logic * category as a condition.
+Read out the sensor within the loop and display different color patterns on the LED matrix depending on the temperature. The following areas are provided in the example:
+ * <20 °
+ * <22 °
+ * <25 °
+ * <27 °
+ * Otherwise
+
+Use the comparison operator ** = ** from the * Logic * department for the query. Change the operator to less than * <*, before that insert a query from the sensor * get "bps0" temperature * and then the temperature value from the * Math * department.
+
+The queries cannot be written with several simple * IF * s one below the other, but they have to be * nested *:
+
+[[/images/tvoc/tvoc-loop-nested.png]]
+
+Since the graphical * Blockly * programming is translated into * Python *, this can also be written with the simpler * else-if * syntax. You can generate the * else-if * using the top * if * (with the gear symbol) in the * Logic * department. With the number wheel, further * else-if * and the final * else * branch can be set under the first * if *.
+
+[[/images/tvoc/tvoc-loop.png]]
+
+In this case, the * Wait 1s * block at the end is only used to save power, since query and display do not have to be carried out at the highest speed.
+
+Optimization can still be achieved by using a variable. The variable is defined in the * Variables * department with any name, e.g. * temperature * and can then also be called up here. Then the sensor is read out at the beginning of the loop and the value is saved in the variable. The variable is then used in the comparison operations, but no more sensor interrogations are carried out. This method reduces the number of times the sensor is accessed within one loop pass. Access to variables is faster and more energy efficient.
+
+[[/images/tvoc/tvoc-loop-variable.png]]
+
+Now load the program * tvoc-loop * from the code repository onto your controller. After the start, the blue or green display will usually be active. If you heat the BPS sensor, e.g. with your hand or breathing air, the temperature display should change. Please note that the sensor is heated, not the controller.
+
+** Reading out the TVOC sensor **
+
+The * TVOC * sensor offers not only 2, but 8 values. At the moment only the * eCO2 * value is of interest. The other values ​​can be derived from the [data sheet](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/9_Gas_Sensors/Datasheets/Sensirion_Gas_Sensors_Datasheet_SGP30.pdf) of the sensor from the manufacturer Sensirion. Unfortunately, the description of M5Stack does not contain all information.
+
+It is used in the same way as the temperature sensor. The * eCO2 * value calculated by the sensor corresponds approximately to the CO2 content in the room air and is specified in * ppm * (parts per million). The indoor climate can be deduced from the CO2 share. The CO2 content is usually around 400ppm. Less than 300ppm indicate a defect in the sensor or incorrect programming. The "green area" is between 400 and 800-1000ppm. Beyond that, how quickly it gets "bad" is somewhat difficult to define. We refer, for example, to the report by the [Federal Environment Agency](https://www.umweltbundesamt.de/sites/default/files/medien/pdfs/kohlendioxid_2008.pdf). Quote:
+
+> In Finland the maximum permissible CO2 concentration in the indoor air under normal weather conditions is 1200 ppm. The Norwegian and Swedish guidelines provide for a maximum CO2 concentration of 1000 ppm for living rooms, schools and offices.
+
+As a rule of thumb you may use the following categories:
+
+  * Up to 1000ppm: harmless
+  * 1000 - 2000ppm: ventilation necessary
+  * Above 2000ppm: leave room
+
+The TVOC sensor reacts very sensitively to blowing, the values sometimes go well over 5000ppm.
+
+**Summary**
+
+You are now able to read the basic values * CO2 * and * temperature * from the two sensors, assign the values to certain areas and implement a suitable display on the LED matrix. 
+
+
+### Advanced example
+** You need the access data of your WLAN and a token from the workshop **
+
+The * Atom Matrix * controller not only has an LED display, but can also be via your WLAN
+Establish an Internet connection via which you can send the sensor data to a server.
+
+We have set up a public [*Dashboard*](https://viz.ok-lab-karlsruhe.de/d/iTuIj08Mk/workshop?orgId=1) for this purpose.
+If you received a token and a number in the workshop, you will see your sensor data there under this number.
+
+[[/images/tvoc/tvoc-dashboard.png]]
+
+The program reads the two values ​​in a loop and transfers them to the OK Lab server with an * HTTP POST request *.
+
+[[/images/tvoc/tvoc-net.png]]
+
+All you have to do is enter your WLAN access data and the token. If there are any errors, you can use the color coding
+find out where the problem is. If everything goes well, the display should pedal between blue-green (start of transmission) and green (transmission completed). The waiting time is preset to 15 minutes. You should not permanently decrease this value.
+
+The code * tvoc-net * can be found in the code repository.
+
+You can also transfer the remaining sensor data to the dashboard. Please use the following * keys *
+
+ * pres (air pressure from the BPS)
+ * h2 (h2 and remaining values ​​from TVOC)
+ * eth
+ * tvoc
+ * baseiaq
+ * baseco2
+ * basetvoc
+
+You can create a new * key * using the ** + ** at the bottom of the * create map * block.
+
+[[/images/tvoc/tvoc-add-key.png]]
+
+
+
+** Attention **: If the WLAN access data is not correct, the connection setup will be repeated very often. During this time there is no LED display. If you do not see any display after programming, the WLAN is probably not configured correctly.
+
+
+### We'll do everything else in the workshop. 
