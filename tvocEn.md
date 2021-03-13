@@ -63,11 +63,11 @@ From left to right, counterclockwise:
 
 In case you've never written a program before: don't be afraid! On our *easy track* it'll be easier than you might think.
 
-If you are already familiar with Arduino or similar things: Yes, there is also a fast lane: In the UIFlow IDE there is the possibility to toggle the*Python code*. Take a look at this with the sample code from [Introduction](#Introduction). You can then program directly in Python after completing the [Downloads](#Software downloads) section.
+If you are already familiar with Arduino or similar things: Yes, there is also a fast lane: In the UIFlow IDE there is the possibility to toggle the*Python code*. Take a look at this with the sample code from [Introduction](#Introduction). You can then program directly in Python after completing the [Downloads](#Downloads) section.
 
 
 
-### Software Downloads
+### Downloads
 The [download page](https://m5stack.com/pages/download) of M5Stack provides a couple of programs for all major platforms (Windows, MacOS and Linux):
 
 [[/images/tvoc/m5downs.png]]
