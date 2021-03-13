@@ -169,7 +169,7 @@ Beachten Sie bitte, dass alle Funktionen, die Sie zum Programm hinzufügen, eine
 
 **Auslesen des Temparatur Sensors**
 
-Der Sensor soll nicht nur einmal ausgelesen werden, sondern dauerhaft. Dazu benötigen Sie eine *While*-Schleife aus dem *Loop*s. Fügen Sie als Bedingung das einfache *True* Symbol aus der Kategorie *Logic* ein.
+Der Sensor soll nicht nur einmal ausgelesen werden, sondern dauerhaft. Dazu benötigen Sie eine *While*-Schleife aus den *Loops*. Fügen Sie als Bedingung das einfache *True* Symbol aus der Kategorie *Logic* ein.
 Innerhalb der Schleife lesen Sie den Sensor aus und zeigen je nach Temperatur unterschiedliche Farbmuster auf der LED Matrix an. Im Beispiel sind folgende Bereiche vorgesehen:
  * <20°
  * <22°
@@ -177,13 +177,13 @@ Innerhalb der Schleife lesen Sie den Sensor aus und zeigen je nach Temperatur un
  * <27°
  * Sonst
 
-Für die Abfrage verwenden Sie den Vergleichs-Operator **=** aus der Abteilung *Logic*. Den Operator ändern Sie auf kleiner *<*, davor fügen Sie eine Abfrage des Sensors ein *get "bps0" temperature* und danach den Temperaturwert aus der Abteilung *Math*.
+Für die Abfrage verwenden Sie den Vergleichs-Operator **=** aus der Abteilung *Logic*. Den Operator ändern Sie auf kleiner *<*, davor fügen Sie eine Abfrage des Sensors *get "bps0" temperature* ein und danach den Temperaturwert aus der Abteilung *Math*.
 
-Die Abfragen können nicht mit mehreren einfachen *IF* untereinander geschrieben werden, sondern sie müssen *geschachtelt* werden:
+Die Abfragen können nicht mit mehreren einfachen *IF*s untereinander geschrieben werden, sondern sie müssen *geschachtelt* werden:
 
 [[/images/tvoc/tvoc-loop-nested.png]]
 
-Da die grafische *Blockly* Programmierung in *Python* übersetzt wird, kann dies auch mit der einfacheren *elsi-if* Syntax geschrieben werden.
+Da die grafische *Blockly* Programmierung in *Python* übersetzt wird, kann dies auch mit der einfacheren *else-if* Syntax geschrieben werden. Das *else-if* erzeugen Sie über das oberste *if* (mit dem Zahnradsymbol) in der Abteilung *Logic*. Mit dem Zahlrad können unter dem ersten *if* weitere *else-if* und der abschliessende *else* Zweig eingestellt werden.   
 
 [[/images/tvoc/tvoc-loop.png]]
 
