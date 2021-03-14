@@ -260,6 +260,14 @@ Einen neuen *key* legen Sie über das **+** unten im Block *create map* an.
 
 [[/images/tvoc/tvoc-add-key.png]]
 
+### Daten Veröffentlichen
+Sie können Ihren Sensor auch auf [Opensensemap](https://opensensemap.org/) registrieren und die Daten 
+in ähnlicher Weise wie oben veröffentlichen. 
+
+Ein Beispiel ist unser Sensor [OK-Box-01](https://opensensemap.org/explore/604e495946c1e7001cf4b4f0)
+
+Weitere Infos folgen ....
+
 
 
 **Achtung**: Wenn die WLAN-Zugangsdaten nicht korrekt sind, wird der Verbindungsaufbau sehr oft wiederholt. In dieser Zeit findet keine LED Anzeige statt. Falls Sie nach der Programmierung gar keine Anzeige sehen, ist vermutlich das WLAN nicht richtig konfiguriert. 
