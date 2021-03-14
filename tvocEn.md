@@ -287,8 +287,16 @@ You can create a new *key* using the **+** at the bottom of the *create map* blo
 [[/images/tvoc/tvoc-add-key.png]]
 
 
-
 **Attention**: If the WLAN access data is not correct, the connection setup will be repeated very often. During this time there is no LED display. If you do not see any display after programming, the WLAN is probably not configured correctly.
+
+
+### Publish to OpenSenseMap
+You can register your sensor on [Opensensemap](https://opensensemap.org/) to publish the data in a similar fashion as above.
+
+Please look at our example sensor [OK-Box-01](https://opensensemap.org/explore/604e495946c1e7001cf4b4f0)
+
+More infos to follow, stay tuned ....
+
 
 
 ### We'll do everything else in the workshop. 
