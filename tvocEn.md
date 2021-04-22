@@ -81,7 +81,9 @@ Arduino-IDE is a completely different kind of tool. While the atom is not an Ard
 
 **Further information and instructions can be found at M5Stack**
 
- * [Quick Start](https://docs.m5stack.com/#/en/quick_start/atom/atom_quick_start_uiflow)
+ * [Quick Start](https://docs.m5stack.com/#/en/quick_start/atom/atom_quick_start_uiflow?id=uiflow-desktop-mode)
+
+ * [UIFlow Programming Basics](https://m5stack.github.io/UIFlow_doc/en/en/Start_programming/Program_structure.html) plus following chapters
 
  * [RGB](https://docs.m5stack.com/#/en/uiflow/hardware?id=rgb)
 
@@ -297,6 +299,15 @@ Please look at our example sensor [OK-Box-01](https://opensensemap.org/explore/6
 
 More infos to follow, stay tuned ....
 
+Start with the registration and the [example from the repository](https://raw.githubusercontent.com/digital-codes/critical-workshops/main/tvoc/tvoc-opensense-example.m5f)
+
+[[/images/tvoc/opensenseExample.png]]
+
+For this example, create a new "custom" device on *OpensenseMap* with a sensor type "temperature". Opensense will then provide identifiers for the box "BOXID" and for the sensor "SENSORID", as well as an "access token". In the example code you have to replace the placeholders with the corresponding values. Furthermore you need  access to your WLAN, so that the *Atom* can transfer data to *OpensenseMap* (like in the previous example). Enter the values for SSID and WIFI-PASSWORD.
+
+Now the *Atom* will transmit the temperature regularly, which you can observe at the *OpensenseMap* website.
+
+Add another sensor in your box for the CO2 value.  *OpensenseMap* requires a separate transmission for each sensor, i.e. a new *POST* block with a different value for "SENSORID" is used each time.
 
 
 ### We'll do everything else in the workshop. 

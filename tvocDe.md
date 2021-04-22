@@ -56,9 +56,11 @@ nicht-signierter Programme gestatten.
 
 Arduino-IDE ist eine völlig andere Art von Werkzeug. Während das Atom in Bezug auf das physikalische Layout kein Arduino ist, ist es weitgehend softwarekompatibel. Die M5Stack-Bibliothek ermöglicht Ihrer Arduino-IDE den Zugriff auf alle Funktionen des Atoms und der Sensoren. Kein *Blockly* und kein *Python* - aber darüber haben wir noch nicht gesprochen.
 
-**Weitere Infos und Anleitungen finden Sie bei M5Stack**
+**Weitere Infos und Anleitungen finden Sie bei M5Stack** (auf Englisch)
 
- * [Quick Start](https://docs.m5stack.com/#/en/quick_start/atom/atom_quick_start_uiflow)
+ * [Quick Start](https://docs.m5stack.com/#/en/quick_start/atom/atom_quick_start_uiflow?id=uiflow-desktop-mode)
+
+ * [Programmierung mit UIFlow](https://m5stack.github.io/UIFlow_doc/en/en/Start_programming/Program_structure.html) und die anschliessenden Kapitel
 
  * [RGB](https://docs.m5stack.com/#/en/uiflow/hardware?id=rgb)
 
@@ -263,13 +265,21 @@ Einen neuen *key* legen Sie über das **+** unten im Block *create map* an.
 **Achtung**: Wenn die WLAN-Zugangsdaten nicht korrekt sind, wird der Verbindungsaufbau sehr oft wiederholt. In dieser Zeit findet keine LED Anzeige statt. Falls Sie nach der Programmierung gar keine Anzeige sehen, ist vermutlich das WLAN nicht richtig konfiguriert. 
 
 ### Veröffentlichen auf OpenSenseMap
-Sie können Ihren Sensor auch auf [Opensensemap](https://opensensemap.org/) registrieren und die Daten 
+Sie können Ihren Sensor auch auf [*OpensenseMap*](https://opensensemap.org/) registrieren und die Daten 
 in ähnlicher Weise wie oben veröffentlichen. 
 
 Ein Beispiel ist unser Sensor [OK-Box-01](https://opensensemap.org/explore/604e495946c1e7001cf4b4f0)
 
-Weitere Infos folgen ....
 
+Starten Sie mit der Registrierung und dem [Beispiel im Repository](https://raw.githubusercontent.com/digital-codes/critical-workshops/main/tvoc/tvoc-opensense-example.m5f)
+
+[[/images/tvoc/opensenseExample.png]]
+
+Für dieses Beispiel legen Sie auf *OpensenseMap* ein neues "custom" Gerät an mit einem Sensor vom Typ "Temperatur". Opensense liefert dann eine Kennung für die Box "BOXID" und für den Sensor "SENSORID", sowie ein "Access-Token". Im Beispiel müssen Sie die Platzhalter durch die entsprechenden Werte ersetzen. Weiterhin benötigen Sie den Zugang zu Ihrem WLAN, damit der *Atom* die Daten zu *OpensenseMap* übertragen kann (wie beim vorherigen Beispiel). Tragen Sie die Daten für SSID und WIFI-PASSWORD ein.
+
+Danach wird der *Atom* reglemäßig die Temperatur übertragen, was Sie auf der *OpensenseMap* Webseite verfolgen können.
+
+Legen Sie für den CO2 Wert einen weiteren Sensor in Ihrer Box an. Bei *OpensenseMap* erfolgt für jeden einzelnen Wert eine separate Übertragung, d.h. es wird jedesmal ein neuer *POST* Block mit einem anderen Wert für "SENSORID" benutzt.
 
 
 ### Alles weitere machen wir im Workshop.
