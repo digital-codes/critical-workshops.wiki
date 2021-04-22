@@ -120,6 +120,11 @@ The controller can start in 3 operating modes
  * USB Mode - to connect to UIFlow via USB
  * Application mode - Starts the last programmed application
 
+See also *Quickstart* (above).
+
+[[/images/tvoc/setMode.jpg]]
+
+
 If we switch on the controller normally - i.e. plug in the USB cable, they start in application mode.
 Without special programming of the LEDs, all LEDs are switched to red, see above.
 
@@ -139,6 +144,7 @@ When the LEDs light up blue, you can start the UIFlow IDE. Select the correct "C
 second row, that's the atom matrix.
 
 [[/images/tvoc/m5flow1.png]]
+
 
 But what is the *"COM" interface*?
 Depending on the computer and operating system, the USB connection to the controller is either found immediately or not. Then an additional program has to be installed, the CP2104 driver, as indicated above. When this is done, should be in the selection field for "COM"

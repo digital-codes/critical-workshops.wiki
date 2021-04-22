@@ -97,6 +97,11 @@ Der Controller kann in 3 Betriebsarten starten
   * USB Mode - zur Verbindung mit UIFlow per USB
   * Anwendungsmode - Started die zuletzt programmierte Anwendung
 
+Wie auch im *Quickstart* (oben) beschreiben.
+
+[[/images/tvoc/setMode.jpg]]
+
+
 Wenn wir die Controller normal einschalten - also das USB Kabel stecken, starten sie im Anwendungsmode. 
 Ohne besondere Programmierung der LEDs werden dabei alle LEDs auf rot geschaltet, siehe oben.
 
