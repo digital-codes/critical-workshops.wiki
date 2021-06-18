@@ -291,8 +291,7 @@ und z.B. als Zeitreihe darstellen.
 [[/images/opensense/chart.png]]
 
 
-Starten Sie mit der Registrierung 
-und dem [Beispiel im Repository](https://raw.githubusercontent.com/digital-codes/critical-workshops/main/tvoc/tvoc-opensense-example.m5f)
+Starten Sie mit der Registrierung auf OpensenseMap.
 
 [[/images/tvoc/opensenseExample.png]]
 
@@ -345,37 +344,19 @@ Im Abschhnitt *Sensors* sehen die Ihren Sensor, notieren Sie auch hier die ID. (
 
 Nun gehen Sie zu den Sicherheitseinstellungen.
 Aktivieren Sie "enable authentication" und erzeugen ein neues Token, sofern noch keins da ist. 
-Kopieren Sie das Token (Auge anklicken) in eine Date zu den IDs.
-Sie werden es später mit weiteren Infos zu Gerät und Sensor noch benötigen.
+Kopieren Sie das Token (Auge anklicken) in die Datei zu den IDs.
 
 [[/images/opensense/boxconfig3.png]]
 
+Wir werden nun mit dem [Beispiel im Repository](https://raw.githubusercontent.com/digital-codes/critical-workshops/main/tvoc/tvoc-opensense-example.m5f)
+ die Sensordaten zu OpensenseMap übetragen.
 
-------
-
-[[/images/opensense/boxconfig4.png]]
-
-
-[[/images/opensense/addsensor1.png]]
-
-Bei anderen Sensoren verfahren Sie entsprechend.
-
-Nachdem alle Daten eingetragen sind
-
-[[/images/opensense/addsensor2.png]]
-
-
-speichern Sie die Konfiguration. Damit erzeugt Opensense die Konfiguration und erzeugt den ID-Code für den Sensor.
-
-[[/images/opensense/addsensor3.png]]
-
-
- Opensense liefert dann eine Kennung für die Box "BOXID" und für den Sensor "SENSORID", sowie ein "Access-Token" (siehe oben). Im Beispiel müssen Sie die Platzhalter durch die entsprechenden Werte ersetzen. Weiterhin benötigen Sie den Zugang zu Ihrem WLAN, damit der *Atom* die Daten zu *OpensenseMap* übertragen kann (wie beim vorherigen Beispiel). Tragen Sie die Daten für SSID und WIFI-PASSWORD ein.
+Die Kennung für die Box "BOXID" und für den Sensor "SENSORID", sowie das "Access-Token" benötigen wir, damit OpensenseMap uns *erkennt* und weiß,
+für welchen Sensor wir Daten schicken. 
+Weiterhin benötigen Sie den Zugang zu Ihrem WLAN, damit der *Atom* die Daten zu *OpensenseMap* übertragen kann (wie beim vorherigen Beispiel). Tragen Sie die Daten für SSID und WIFI-PASSWORD ein.
 
 Danach wird der *Atom* reglemäßig die Temperatur übertragen, was Sie auf der *OpensenseMap* Webseite verfolgen können.
 
-Legen Sie für den CO2 Wert einen weiteren Sensor in Ihrer Box an. Bei *OpensenseMap* erfolgt für jeden einzelnen Wert eine separate Übertragung, d.h. es wird jedesmal ein neuer *POST* Block mit einem anderen Wert für "SENSORID" benutzt.
-
-
-### Alles weitere machen wir im Workshop.
+Wenn dies funktioniert, können Sie für den CO2-Wert und den Luftdruck entsprechend weitere Sensoren zu Ihrer Box hinzufügen und das Programm erweitern.
+Bei *OpensenseMap* erfolgt für jeden einzelnen Wert eine separate Übertragung, d.h. es wird jedesmal ein neuer *POST* Block mit einem anderen Wert für "SENSORID" benutzt.
 
