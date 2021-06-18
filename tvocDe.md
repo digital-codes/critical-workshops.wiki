@@ -278,7 +278,7 @@ Daten hochzuladen. Wir werden dazu *HTTP Post Requests* verwenden.
 
 Ein Beispiel ist unser Sensor [OK-Box-01](https://opensensemap.org/explore/604e495946c1e7001cf4b4f0)
 
-Man findet den Sensor auf der OpenseneMap Seite entweder durch Auswahl auf der Karte, oder über das Suchfeld.
+Man findet den Sensor auf der OpenseneMap Seite entweder durch Auswahl auf der Karte, oder über das Suchfeld oben.
 
 [[/images/opensense/selectSensor.png]]
 
@@ -291,12 +291,80 @@ und z.B. als Zeitreihe darstellen.
 [[/images/opensense/chart.png]]
 
 
-
-Starten Sie mit der Registrierung und dem [Beispiel im Repository](https://raw.githubusercontent.com/digital-codes/critical-workshops/main/tvoc/tvoc-opensense-example.m5f)
+Starten Sie mit der Registrierung 
+und dem [Beispiel im Repository](https://raw.githubusercontent.com/digital-codes/critical-workshops/main/tvoc/tvoc-opensense-example.m5f)
 
 [[/images/tvoc/opensenseExample.png]]
 
-Für dieses Beispiel legen Sie auf *OpensenseMap* ein neues "custom" Gerät an mit einem Sensor vom Typ "Temperatur". Opensense liefert dann eine Kennung für die Box "BOXID" und für den Sensor "SENSORID", sowie ein "Access-Token". Im Beispiel müssen Sie die Platzhalter durch die entsprechenden Werte ersetzen. Weiterhin benötigen Sie den Zugang zu Ihrem WLAN, damit der *Atom* die Daten zu *OpensenseMap* übertragen kann (wie beim vorherigen Beispiel). Tragen Sie die Daten für SSID und WIFI-PASSWORD ein.
+Zunächst registrieren Sie sich als neuer Benutzer.
+
+[[/images/opensense/register.png]]
+
+Danach registrieren Sie eine neue *Box*, d.h. ein Geräte mit Sensoren.
+Diese Aufteilung in Gerät und Sensor ist typisch bei Opensensemap und auch sonst recht gebräuchlich. 
+
+Für dieses Beispiel legen Sie ein neues "custom" **Gerät** an und fügen anschliessen den **Sensor** hinzu.
+
+Die Übersicht hier zeigt bereits 2 Boxen, legen legen jetzt über *New Sensebox* eine neue an.
+
+[[/images/tvoc/boxlist.png]]
+
+Für jede Box wird hier die ID angezeigt, diese werden Sie später benötigen, um Daten hochzuladen.
+
+Zunächst müssen Sie den Bedingungen zustimmen.
+
+[[/images/tvoc/newbox1.png]]
+
+
+Beginnen Sie bei der Konfiguration mit den allgemeinen Daten zu Ihrem Gerät.
+
+[[/images/tvoc/newbox2.png]]
+
+Dann kommt der Standort, der wahrscheinlich über die Ortserkennung schon eingetragen ist. Überprüfen Sie das.
+
+Jetzt legen wir im Abschhnitt *Sensors* neuen Sensor vom Typ "Temperatur" an.
+
+[[/images/tvoc/newbox3.png]]
+
+Dazu wählen wir das passende Symbol und den Typ *Temperatur*, als Einheit °C und als Typ BMP280, das ist der Sensorbaustein in unserem Modul.
+
+[[/images/tvoc/newbox4.png]]
+
+Wir klicken auf *Next* und prüfen auf der nächsten Seite die Daten, dann auf *Finish*
+
+[[/images/tvoc/newbox5.png]]
+
+
+
+
+
+
+[[/images/tvoc/boxconfig3.png]]
+
+und die Sicherheitseinstellung.
+Hier aktivieren Sie "enable authentication" und erzeugen ein neues Token. Kopieren Sie das Token in eine Daten.
+Sie werden es später mit weiteren Infos zu Gerät und Sensor noch benötigen.
+
+[[/images/tvoc/boxconfig4.png]]
+
+Jetzt legen wir im Abschhnitt *Sensors* mit den großen **+** einen neuen Sensor vom Typ "Temperatur" an (auf dem Bild sind schon 2 Sensoren vorhanden, der neue ist ganz unten).
+Dazu wählen wir das passende Symbol und den Typ *Temperatur*, als Einheit °C und als Typ BMP280, das ist der Sensorbaustein in unserem Modul.
+
+[[/images/tvoc/addsensor1.png]]
+
+Bei anderen Sensoren verfahren Sie entsprechend.
+
+Nachdem alle Daten eingetragen sind
+
+[[/images/tvoc/addsensor2.png]]
+
+
+speichern Sie die Konfiguration. Damit erzeugt Opensense die Konfiguration und erzeugt den ID-Code für den Sensor.
+
+[[/images/tvoc/addsensor3.png]]
+
+
+ Opensense liefert dann eine Kennung für die Box "BOXID" und für den Sensor "SENSORID", sowie ein "Access-Token" (siehe oben). Im Beispiel müssen Sie die Platzhalter durch die entsprechenden Werte ersetzen. Weiterhin benötigen Sie den Zugang zu Ihrem WLAN, damit der *Atom* die Daten zu *OpensenseMap* übertragen kann (wie beim vorherigen Beispiel). Tragen Sie die Daten für SSID und WIFI-PASSWORD ein.
 
 Danach wird der *Atom* reglemäßig die Temperatur übertragen, was Sie auf der *OpensenseMap* Webseite verfolgen können.
 
