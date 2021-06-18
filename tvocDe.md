@@ -344,10 +344,11 @@ Im Abschhnitt *Sensors* sehen die Ihren Sensor, notieren Sie auch hier die ID. (
 [[/images/opensense/boxconfig2.png]]
 
 Nun gehen Sie zu den Sicherheitseinstellungen.
-Aktivieren Sie "enable authentication" und erzeugen ein neues Token. Kopieren Sie das Token in eine Daten.
+Aktivieren Sie "enable authentication" und erzeugen ein neues Token, sofern noch keins da ist. 
+Kopieren Sie das Token (Auge anklicken) in eine Date zu den IDs.
 Sie werden es später mit weiteren Infos zu Gerät und Sensor noch benötigen.
 
-[[/images/opensense/boxconfig2.png]]
+[[/images/opensense/boxconfig3.png]]
 
 
 ------
