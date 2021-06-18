@@ -358,3 +358,41 @@ Danach wird der *Atom* reglemäßig die Temperatur übertragen, was Sie auf der 
 Wenn dies funktioniert, können Sie für den CO2-Wert und den Luftdruck entsprechend weitere Sensoren zu Ihrer Box hinzufügen und das Programm erweitern.
 Bei *OpensenseMap* erfolgt für jeden einzelnen Wert eine separate Übertragung, d.h. es wird jedesmal ein neuer *POST* Block mit einem anderen Wert für "SENSORID" benutzt.
 
+Der vereinfachte *Python* Code (ohne Sensorabfrage und LED Anzeige) ist hier:
+
+```
+from m5stack import *
+from m5ui import *
+from uiflow import *
+import time
+import wifiCfg
+import urequests
+
+t = 20.1
+
+wifiCfg.doConnect('wifi_ssid', 'wifi_pwd')
+
+
+# Describe this function...
+while True:
+  if wifiCfg.wlan_sta.isconnected():
+    t = t + .5
+    wait(1)
+    try:
+      req = urequests.request(method='POST', url='https://api.opensensemap.org/boxes/BOXID/SENSORID',\
+                              json={'value':t}, headers={'Authorization':TOKEN,'content-type':'application/json; charset=utf-8'})
+      print(req.status_code)
+      print(req.text)
+      if (req.status_code) == 201:
+        wait(1)
+      else:
+        wait(1)
+    except:
+      wait(1)
+  wait(900)
+
+```
+
+Damit läßt sich das Atom Programm einfach erweitern.
+
+
