@@ -273,7 +273,23 @@ Einen neuen *key* legen Sie über das **+** unten im Block *create map* an.
 Sie können Ihren Sensor auch auf [*OpensenseMap*](https://opensensemap.org/) registrieren und die Daten 
 in ähnlicher Weise wie oben veröffentlichen. 
 
+OpensenseMap ist eine öffentlich Plattform zur Visualisierung von Sensordaten. Sie bietet verschieden Möglichkeiten,
+Daten hochzuladen. Wir werden dazu *HTTP Post Requests* verwenden. 
+
 Ein Beispiel ist unser Sensor [OK-Box-01](https://opensensemap.org/explore/604e495946c1e7001cf4b4f0)
+
+Man findet den Sensor auf der OpenseneMap Seite entweder durch Auswahl auf der Karte, oder über das Suchfeld.
+
+[[/images/opensense/selectSensor.png]]
+
+Die letzten Daten werden rechts in der Leiste angezeigt. Man kann auch die Daten für eine längere Zeit herunterladen.
+
+[[/images/opensense/download.png]]
+
+und z.B. als Zeitreihe darstellen.
+
+[[/images/opensense/chart.png]]
+
 
 
 Starten Sie mit der Registrierung und dem [Beispiel im Repository](https://raw.githubusercontent.com/digital-codes/critical-workshops/main/tvoc/tvoc-opensense-example.m5f)
