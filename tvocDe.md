@@ -334,21 +334,26 @@ Wir klicken auf *Next* und prüfen auf der nächsten Seite die Daten, dann auf *
 
 [[/images/opensense/newbox5.png]]
 
+Im Dashboard sehen Sie jetzt die Box, notieren Sie die ID.
+Dann gehen Sie auf *Edit*, danach sehen Sie Ihre Box und können eine Beschreibung eingeben.
 
+[[/images/opensense/boxconfig1.png]]
 
+Im Abschhnitt *Sensors* sehen die Ihren Sensor, notieren Sie auch hier die ID. (Im Bild sind 2 Sensoren zu sehen)
 
+[[/images/opensense/boxconfig2.png]]
 
-
-[[/images/opensense/boxconfig3.png]]
-
-und die Sicherheitseinstellung.
-Hier aktivieren Sie "enable authentication" und erzeugen ein neues Token. Kopieren Sie das Token in eine Daten.
+Nun gehen Sie zu den Sicherheitseinstellungen.
+Aktivieren Sie "enable authentication" und erzeugen ein neues Token. Kopieren Sie das Token in eine Daten.
 Sie werden es später mit weiteren Infos zu Gerät und Sensor noch benötigen.
+
+[[/images/opensense/boxconfig2.png]]
+
+
+------
 
 [[/images/opensense/boxconfig4.png]]
 
-Jetzt legen wir im Abschhnitt *Sensors* mit den großen **+** einen neuen Sensor vom Typ "Temperatur" an (auf dem Bild sind schon 2 Sensoren vorhanden, der neue ist ganz unten).
-Dazu wählen wir das passende Symbol und den Typ *Temperatur*, als Einheit °C und als Typ BMP280, das ist der Sensorbaustein in unserem Modul.
 
 [[/images/opensense/addsensor1.png]]
 
