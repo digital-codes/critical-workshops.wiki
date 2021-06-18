@@ -307,61 +307,61 @@ Für dieses Beispiel legen Sie ein neues "custom" **Gerät** an und fügen ansch
 
 Die Übersicht hier zeigt bereits 2 Boxen, legen legen jetzt über *New Sensebox* eine neue an.
 
-[[/images/tvoc/boxlist.png]]
+[[/images/opensense/boxlist.png]]
 
 Für jede Box wird hier die ID angezeigt, diese werden Sie später benötigen, um Daten hochzuladen.
 
 Zunächst müssen Sie den Bedingungen zustimmen.
 
-[[/images/tvoc/newbox1.png]]
+[[/images/opensense/newbox1.png]]
 
 
 Beginnen Sie bei der Konfiguration mit den allgemeinen Daten zu Ihrem Gerät.
 
-[[/images/tvoc/newbox2.png]]
+[[/images/opensense/newbox2.png]]
 
 Dann kommt der Standort, der wahrscheinlich über die Ortserkennung schon eingetragen ist. Überprüfen Sie das.
 
 Jetzt legen wir im Abschhnitt *Sensors* neuen Sensor vom Typ "Temperatur" an.
 
-[[/images/tvoc/newbox3.png]]
+[[/images/opensense/newbox3.png]]
 
 Dazu wählen wir das passende Symbol und den Typ *Temperatur*, als Einheit °C und als Typ BMP280, das ist der Sensorbaustein in unserem Modul.
 
-[[/images/tvoc/newbox4.png]]
+[[/images/opensense/newbox4.png]]
 
 Wir klicken auf *Next* und prüfen auf der nächsten Seite die Daten, dann auf *Finish*
 
-[[/images/tvoc/newbox5.png]]
+[[/images/opensense/newbox5.png]]
 
 
 
 
 
 
-[[/images/tvoc/boxconfig3.png]]
+[[/images/opensense/boxconfig3.png]]
 
 und die Sicherheitseinstellung.
 Hier aktivieren Sie "enable authentication" und erzeugen ein neues Token. Kopieren Sie das Token in eine Daten.
 Sie werden es später mit weiteren Infos zu Gerät und Sensor noch benötigen.
 
-[[/images/tvoc/boxconfig4.png]]
+[[/images/opensense/boxconfig4.png]]
 
 Jetzt legen wir im Abschhnitt *Sensors* mit den großen **+** einen neuen Sensor vom Typ "Temperatur" an (auf dem Bild sind schon 2 Sensoren vorhanden, der neue ist ganz unten).
 Dazu wählen wir das passende Symbol und den Typ *Temperatur*, als Einheit °C und als Typ BMP280, das ist der Sensorbaustein in unserem Modul.
 
-[[/images/tvoc/addsensor1.png]]
+[[/images/opensense/addsensor1.png]]
 
 Bei anderen Sensoren verfahren Sie entsprechend.
 
 Nachdem alle Daten eingetragen sind
 
-[[/images/tvoc/addsensor2.png]]
+[[/images/opensense/addsensor2.png]]
 
 
 speichern Sie die Konfiguration. Damit erzeugt Opensense die Konfiguration und erzeugt den ID-Code für den Sensor.
 
-[[/images/tvoc/addsensor3.png]]
+[[/images/opensense/addsensor3.png]]
 
 
  Opensense liefert dann eine Kennung für die Box "BOXID" und für den Sensor "SENSORID", sowie ein "Access-Token" (siehe oben). Im Beispiel müssen Sie die Platzhalter durch die entsprechenden Werte ersetzen. Weiterhin benötigen Sie den Zugang zu Ihrem WLAN, damit der *Atom* die Daten zu *OpensenseMap* übertragen kann (wie beim vorherigen Beispiel). Tragen Sie die Daten für SSID und WIFI-PASSWORD ein.
