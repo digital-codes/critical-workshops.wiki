@@ -291,11 +291,7 @@ und z.B. als Zeitreihe darstellen.
 [[/images/opensense/chart.png]]
 
 
-Starten Sie mit der Registrierung auf OpensenseMap.
-
-[[/images/tvoc/opensenseExample.png]]
-
-Zunächst registrieren Sie sich als neuer Benutzer.
+Starten Sie auf OpensenseMap und registrieren Sie sich als neuer Benutzer.
 
 [[/images/opensense/register.png]]
 
@@ -350,6 +346,8 @@ Kopieren Sie das Token (Auge anklicken) in die Datei zu den IDs.
 
 Wir werden nun mit dem [Beispiel im Repository](https://raw.githubusercontent.com/digital-codes/critical-workshops/main/tvoc/tvoc-opensense-example.m5f)
  die Sensordaten zu OpensenseMap übetragen.
+
+[[/images/tvoc/opensenseExample.png]]
 
 Die Kennung für die Box "BOXID" und für den Sensor "SENSORID", sowie das "Access-Token" benötigen wir, damit OpensenseMap uns *erkennt* und weiß,
 für welchen Sensor wir Daten schicken. 
