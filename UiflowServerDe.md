@@ -25,20 +25,20 @@ Atom über WiFi und nicht über ein Kabel. Die Verwendung eines Tokens ist erfor
 
 Flow - Offline - Config - Run
 
-![](atom-modes.png)
+![](/images/atom-modes.png)
 
 
 ## UiFlow Pairing
 
 Eingabe des Tokens für den Sensor
 
-![](atom-pairing.png)
+![](/images/atom-pairing.png)
 
 ## UiFlow
 
 Anzeige des UiFlow Verbindungsstatus
 
-![](atom-uiflow-connect.png)
+![](/images/atom-uiflow-connect.png)
 
 Achtung: Nicht immer stabile Verbindung!
 
@@ -71,6 +71,7 @@ WLan: karlsruhe.freifunk.net
 [Dokument-Link](https://cloud.ok-lab-karlsruhe.de/index.php/s/2gPp6nsQJtnC6js)
 
 [Dashboard Link](https://things.ok-lab-karlsruhe.de/dashboard/2ed571d0-712d-11ec-874e-49c7e6857ff6?publicId=a41e68a0-0bc2-11ec-919d-8bc50394b7ca)
+
 
 **Thingsboard Tokens wie API Keys**
 
