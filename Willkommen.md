@@ -4,7 +4,7 @@
 
 *Bitte beachten Sie: es gibt noch einige automatisch übesetzte Abschnitte. Wenn Sie bei der Verbesserung helfen wollen, freuen wir uns über Ihren PR!*
 
-Wir planen eine Reihe von Workshops zu verschiedenen Themen im Zusammenhang mit der [Ausstellung **Critical-Zones**](https://critical-zones.zkm.de/).
+Wir planen eine Reihe von Workshops zu verschiedenen Themen im Zusammenhang mit Ausstellungen am ZKM, z.B. [**Critical-Zones**](https://critical-zones.zkm.de/) und [**Biomedien**](https://zkm.de/de/ausstellung/2021/12/biomedien).
 
 ### Umgebungssensoren
 sind das erste Thema. Es werden zwei Arten von Sensoren verwendet, ein Sensor, der die gesamten [flüchtigen organischen Verbindungen](https://de.wikipedia.org/wiki/Fl%C3%BCchtige_organische_Verbindungen) (*tvoc*, dies ist auch das Kürzel für den Workshop hier im Wiki) in der Raumluft misst, und ein Luftdruck- und Temperatursensor (Baro).
