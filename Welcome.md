@@ -6,6 +6,11 @@
 
 We're planning to prepare a number of workshops on different topics, related to the **Critical-Zones** [exhibition.](https://critical-zones.zkm.de/)
 
+## Important
+Starting in 2026, the sensors are controlled via the [web interface](https://flow.m5stack.com/) and the "serial" connection over the USB cable. Select version 1.0 on the start page of the web interface, and the controller Atom-Matrix in the "Settings" menu. You can also set the language there. Entering an API key is no longer necessary.
+
+Use is only possible with the Chrome browser (or Edge on Windows).
+
 ### Environmental sensors 
 are the first topic. Two types of sensors will be used, 
 a sensor which measures the total [volatile organic compounds](https://en.wikipedia.org/wiki/Volatile_organic_compound) (*tvoc*, this is also the workshop label in this Wiki) in the room air and 
