@@ -6,6 +6,10 @@
 
 Wir planen eine Reihe von Workshops zu verschiedenen Themen im Zusammenhang mit Ausstellungen am ZKM, z.B. [**Critical-Zones**](https://critical-zones.zkm.de/) und [**Biomedien**](https://zkm.de/de/ausstellung/2021/12/biomedien).
 
+## Achtung
+Ab 2026 werden die Sensoren mit der [Web-Oberfläche](https://flow.m5stack.com) und der "seriellen" Verbindung über das USB Kabel angesteuert. Wählt die Version 1.0 auf der Startseit der Weboberfläche und den Controller Atom-Matrix im "Settings" Menu. Dort kann auch die Sprach eingestellt werden. Die EIngabe eines API-Keys dort ist nicht mehr notwendig.
+Die Benutzung ist nur mit dem Chrome Browser (oder Edge auf Windows) möglich.
+
 ### Umgebungssensoren
 sind das erste Thema. Es werden zwei Arten von Sensoren verwendet, ein Sensor, der die gesamten [flüchtigen organischen Verbindungen](https://de.wikipedia.org/wiki/Fl%C3%BCchtige_organische_Verbindungen) (*tvoc*, dies ist auch das Kürzel für den Workshop hier im Wiki) in der Raumluft misst, und ein Luftdruck- und Temperatursensor (Baro).
 
