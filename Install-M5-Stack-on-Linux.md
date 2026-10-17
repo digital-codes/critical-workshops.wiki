@@ -1,3 +1,7 @@
+# We don't actually install anything anymore. All is handled via the Web-UI. 
+
+**Stop reading here**
+
 # Installation on Linux
 
 To use serial devices you as the user may need to be in certain group. 
